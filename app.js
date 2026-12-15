@@ -4,18 +4,18 @@
  */
 
 const WEEKS_DATA = [
-  { id: 1, name: "Week-1", pdf: "output/pdf/Introduction_to_Generative_AI_week_1_QP.pdf", size: "817 KB" },
-  { id: 2, name: "Week-2", pdf: "output/pdf/Introduction_to_Generative_AI_week_2_QP.pdf", size: "3 MB" },
-  { id: 3, name: "Week-3", pdf: "output/pdf/Introduction_to_Generative_AI_week_3_QP.pdf", size: "507 KB" },
+  { id: 1, name: "Week-1", pdf: "output/pdf/Introduction_to_Generative_AI_week_1_QP.pdf", size: "931 KB" },
+  { id: 2, name: "Week-2", pdf: "output/pdf/Introduction_to_Generative_AI_week_2_QP.pdf", size: "5 MB" },
+  { id: 3, name: "Week-3", pdf: "output/pdf/Introduction_to_Generative_AI_week_3_QP.pdf", size: "984 KB" },
   { id: 4, name: "Week-4", pdf: "output/pdf/Introduction_to_Generative_AI_week_4_QP.pdf", size: "1 MB" },
-  { id: 5, name: "Week-5", pdf: "output/pdf/Introduction_to_Generative_AI_week_5_QP.pdf", size: "73 KB" },
-  { id: 6, name: "Week-6", pdf: "output/pdf/Introduction_to_Generative_AI_week_6_QP.pdf", size: "557 KB" },
-  { id: 7, name: "Week-7", pdf: "output/pdf/Introduction_to_Generative_AI_week_7_QP.pdf", size: "27 KB" },
+  { id: 5, name: "Week-5", pdf: "output/pdf/Introduction_to_Generative_AI_week_5_QP.pdf", size: "586 KB" },
+  { id: 6, name: "Week-6", pdf: "output/pdf/Introduction_to_Generative_AI_week_6_QP.pdf", size: "2 MB" },
+  { id: 7, name: "Week-7", pdf: "output/pdf/Introduction_to_Generative_AI_week_7_QP.pdf", size: "46 KB" },
   { id: 8, name: "Week-8", pdf: "output/pdf/Introduction_to_Generative_AI_week_8_QP.pdf", size: "54 KB" },
-  { id: 9, name: "Week-9", pdf: "output/pdf/Introduction_to_Generative_AI_week_9_QP.pdf", size: "227 KB" },
-  { id: 10, name: "Week-10", pdf: "output/pdf/Introduction_to_Generative_AI_week_10_QP.pdf", size: "574 KB" },
-  { id: 11, name: "Week-11", pdf: "output/pdf/Introduction_to_Generative_AI_week_11_QP.pdf", size: "12 KB" },
-  { id: 12, name: "Week-12", pdf: "output/pdf/Introduction_to_Generative_AI_week_12_QP.pdf", size: "176 KB" }
+  { id: 9, name: "Week-9", pdf: "output/pdf/Introduction_to_Generative_AI_week_9_QP.pdf", size: "699 KB" },
+  { id: 10, name: "Week-10", pdf: "output/pdf/Introduction_to_Generative_AI_week_10_QP.pdf", size: "842 KB" },
+  { id: 11, name: "Week-11", pdf: "output/pdf/Introduction_to_Generative_AI_week_11_QP.pdf", size: "55 KB" },
+  { id: 12, name: "Week-12", pdf: "output/pdf/Introduction_to_Generative_AI_week_12_QP.pdf", size: "177 KB" }
 ];
 const PDF_VERSION = "1a00ce668df5";
 const pdfUrl = week => `${week.pdf}?v=${PDF_VERSION}`;
