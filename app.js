@@ -17,7 +17,7 @@ const WEEKS_DATA = [
   { id: 11, name: "Week-11", pdf: "output/pdf/Introduction_to_Generative_AI_week_11_QP.pdf", size: "55 KB" },
   { id: 12, name: "Week-12", pdf: "output/pdf/Introduction_to_Generative_AI_week_12_QP.pdf", size: "177 KB" }
 ];
-const PDF_VERSION = "1a00ce668df5";
+const PDF_VERSION = "862bbb9688bf";
 const pdfUrl = week => `${week.pdf}?v=${PDF_VERSION}`;
 
 // App State
