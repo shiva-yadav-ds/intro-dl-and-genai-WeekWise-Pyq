@@ -1,0 +1,37 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\graphicspath{{img/}}
+\hypersetup{pdfauthor={Shiva Yadav}, pdftitle={IITM BS DL and GenAI - Week @W@ Practice Questions}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\textcolor{gray!60}{\small Shiva(25f1000035)}}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\textcolor{gray!60}{\small Shiva(25f1000035)}}\renewcommand{\headrulewidth}{0pt}}
+\newcommand{\examheading}[1]{{\sffamily\bfseries\Large #1}\par\vspace{2pt}}
+\newcommand{\qhead}[2]{\par\vspace{2pt}\noindent\textbf{#1.} {\small [#2]}\par\nopagebreak}
+\newcommand{\srcans}[1]{\freeend{\par\nopagebreak\hfill [Source ans: #1]}\par\vspace{4pt}}
+\newcommand{\blockimg}[2]{\par\nobreak\noindent\hspace*{3pt}\includegraphics[width=#1]{#2}\par}
+\newcommand{\centredimg}[2]{\par\nobreak{\centering\includegraphics[width=#1]{#2}\par}}
+\newcommand{\optimg}[2]{\includegraphics[width=#1]{#2}}
+\newcommand{\inlineimg}[2]{\raisebox{-0.22\height}{\includegraphics[width=#1]{#2}}}
+\makeatletter\@beginparpenalty=10000\newcommand{\keepend}{\global\@endparpenalty=10000}\newcommand{\freeend}{\global\@endparpenalty=-51}\makeatother
+\newenvironment{options}{\keepend\begin{enumerate}[label=(\alph*),leftmargin=*,align=left,itemsep=4pt,topsep=4pt,parsep=0pt]}{\end{enumerate}}
+\newcommand{\notebox}[1]{\par{\small\itshape #1}\par}
+\newcommand{\srcansnote}[2]{\freeend{\par\nopagebreak\hfill [Source ans: #1]}\par\nobreak{\small\itshape\interlinepenalty=10000 Source note: #2\par}\vspace{4pt}}
+\begin{document}
+\begin{center}
+\fbox{\fbox{\parbox{0.86\textwidth}{\centering\vspace{4pt}{\sffamily\bfseries\huge Week @W@ GenAI}\vspace{4pt}}}}
+\end{center}
+\vspace{6pt}
+\input{tex/Introduction_to_Generative_AI_week_@W@_QP.tex}
+\end{document}

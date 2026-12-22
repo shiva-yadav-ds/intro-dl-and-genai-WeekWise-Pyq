@@ -1,0 +1,211 @@
+\examheading{2026 Sept13 ET (FN)}
+\qhead{1}{Source Q23; SA}
+\noindent The Inception Score is \hfil\penalty0\hfilneg \inlineimg{193.9pt}{n_2026May_fn_015-180.png}. For a badly-trained model, every generated image's conditional label distribution \inlineimg{39.7pt}{n_2026May_fn_015-181.png} is \textbf{exactly equal} to the marginal \inlineimg{28.2pt}{n_2026May_fn_015-182.png}. What is the resulting IS?
+\srcans{0.99 to 1.01}
+\newpage
+\examheading{2026 Sept13 ET (AN)}
+\qhead{2}{Source Q8; MCQ}
+\noindent A GAN suddenly starts producing almost the same single image regardless of the input noise z, even though the discriminator is fooled. This failure is called:
+
+\begin{options}
+  \item{} Mass covering
+  \item{} Posterior collapse
+  \item{} Mode collapse
+  \item{} Reparameterization
+\end{options}
+\srcans{c}
+\qhead{3}{Source Q22; SA}
+\noindent Using the FID formula, the real and generated covariances are \inlineimg{99.2pt}{n_2026May_an_014-148.png} and \inlineimg{99.2pt}{n_2026May_an_015-149.png}, and the means are equal. Compute the FID. \emph{(Answer to 2 decimal points)}
+\srcans{1.99 to 2.01}
+\newpage
+\examheading{2026 Aug16 Quiz-2}
+\qhead{4}{Source Q3; MCQ}
+\noindent Suppose during training
+
+\noindent \textbf{Epoch 1}
+
+\noindent D(real)=0.90\\
+D(fake)=0.10
+
+\noindent Later
+
+\noindent \textbf{Epoch 20}
+
+\noindent D(real)=0.999\\
+D(fake)=0.0001
+
+\noindent What problem is most likely? (Here, D(\emph{x}) represents Discriminator's output on image \emph{x})
+
+\begin{options}
+  \item{} Discriminator has become too strong, leading to vanishing gradients for the generator.
+  \item{} Mode collapse has definitely occurred.
+  \item{} Generator has perfectly learned the data distribution.
+  \item{} The discriminator will stop updating permanently.
+\end{options}
+\srcans{a}
+\qhead{5}{Source Q11; MCQ}
+\noindent A GAN is trained on images preprocessed using the following PyTorch transformation:
+
+\centredimg{278.0pt}{w9_i009.png}
+\noindent Which of the following activation functions are most suitable for the final layers of the Generator and Discriminator, respectively?
+
+\begin{options}
+  \item{} Tanh, Sigmoid
+  \item{} Sigmoid, Tanh
+  \item{} ReLU, Sigmoid
+  \item{} Tanh, Tanh
+  \item{} Sigmoid, Sigmoid
+  \item{} ReLU, ReLU
+\end{options}
+\srcans{a}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\qhead{6}{Source Q17; MSQ}
+\noindent Which of the following situations may lead to a mode collapse while training a GAN?
+
+\begin{options}
+  \item{} A GAN trained on MNIST generates only the digit ‘3’ repeatedly, even though the dataset contains digits 0-9.
+  \item{} GAN generates limited variations of faces with similar expressions despite diverse training data.
+  \item{} The GAN underfits the training data.
+  \item{} The discriminator becomes accurate straightaway after training the GAN on just the first 5 images.
+\end{options}
+\srcans{a, b}
+\qhead{7}{Source Q18; MSQ}
+\noindent Consider the evaluation metrics commonly used for generative models: \textbf{Fréchet Inception Distance (FID)}, \textbf{Inception Score (IS)}, and \textbf{CLIP Score}.
+
+\noindent Which of the following statements are correct?
+
+\begin{options}
+  \item{} FID compares the mean and covariance of real and generated feature distributions extracted from a pretrained Inception network.
+  \item{} Inception Score directly compares generated images with real images.
+  \item{} A lower FID score indicates that generated samples are closer to the real data distribution.
+  \item{} Inception Score rewards images that are both classifiable (low entropy conditional distribution) and diverse (high entropy marginal distribution).
+  \item{} CLIP Score requires real images to compute the metric.
+  \item{} CLIP Score measures alignment between generated images and their corresponding text prompts.
+  \item{} FID and Inception Score both explicitly evaluate text-image alignment.
+\end{options}
+\srcans{a, c, d, f}
+\qhead{8}{Source Q19; MSQ}
+\noindent A text-to-image generative model is evaluated on three metrics with the following results:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item \textbf{FID = 8.5}
+  \item \textbf{Inception Score (IS) = 2.1}
+  \item \textbf{CLIP Score = 0.34}
+\end{itemize}
+\noindent For comparison, a strong baseline model on the same dataset achieves:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item \textbf{FID = 15.2}
+  \item \textbf{IS = 6.8}
+  \item \textbf{CLIP Score = 0.31}
+\end{itemize}
+\noindent Which of the following interpretations are correct?
+
+\begin{options}
+  \item{} The new model generates images that are statistically closer to the real data distribution than the baseline.
+  \item{} The new model produces more class-diverse samples than the baseline.
+  \item{} The new model likely generates less classifiable or less confident object predictions compared to the baseline.
+  \item{} The new model aligns slightly better with the provided text prompts than the baseline.
+  \item{} The higher CLIP score guarantees better perceptual image quality.
+  \item{} The baseline model likely generates more diverse categories of images than the new model.
+\end{options}
+\srcans{a, c, d, f}
+\newpage
+\examheading{2026 Apr12 Quiz-2}
+\qhead{9}{Source Q4; MCQ}
+\noindent Which of the following code snippets generates fake images from random noise for training a fully connected GAN network?
+
+\begin{options}
+  \item{} \inlineimg{307.8pt}{w9_i001.png}
+  \item{} \inlineimg{307.8pt}{w9_i002.png}
+  \item{} \inlineimg{302.1pt}{w9_i003.png}
+  \item{} \inlineimg{355.2pt}{w9_i004.png}
+\end{options}
+\srcans{b}
+\qhead{10}{Source Q6; MCQ}
+\noindent Consider the following architecture for a discriminator:
+
+\centredimg{332.0pt}{w9_i005.png}
+\noindent In which of the following lines would you suggest code changes to make the discriminator work as intended?
+
+\begin{options}
+  \item{} Line1
+  \item{} Line2
+  \item{} Line3
+  \item{} The code will perfectly work as intended for a discriminator
+\end{options}
+\srcans{d}
+\qhead{11}{Source Q14; MSQ}
+\noindent In a GAN training loop, the following function is used before each backward pass:
+
+\centredimg{383.2pt}{n_2026Jan_q2_009-097.png}
+\noindent Suppose a GAN is trained and this function is used in every iteration with learning rate $\alpha$ = 0.01 :
+
+\noindent During iteration 1:
+
+\noindent The true discriminator gradient ($\nabla$$\theta$\_D L\_D) = 0.6\\
+The true generator gradient ($\nabla$$\theta$\_G L\_G) = 0.5
+
+\noindent During iteration 2:
+
+\noindent The new discriminator gradient ($\nabla$$\theta$\_D L\_D) = 0.4\\
+The new generator gradient ($\nabla$$\theta$\_G L\_G) = 0.2
+
+\noindent What will be the effective parameter update after the second iteration (assume gradients accumulate linearly in PyTorch)?
+
+\begin{options}
+  \item{} $\theta$\_D $\leftarrow$ $\theta$\_D - 0.004
+  \item{} $\theta$\_D $\leftarrow$ $\theta$\_D + 0.004
+  \item{} $\theta$\_D $\leftarrow$ $\theta$\_D + 0.010
+  \item{} $\theta$\_G $\leftarrow$ $\theta$\_G - 0.010
+  \item{} $\theta$\_G $\leftarrow$ $\theta$\_G - 0.002
+  \item{} $\theta$\_G $\leftarrow$ $\theta$\_G - 0.007
+\end{options}
+\srcans{a, f}
+\qhead{12}{Source Q15; MSQ}
+\noindent During GAN training, the following code is used to update the discriminator:
+
+\centredimg{341.0pt}{w9_i007.png}
+\noindent However the code doesnt work as intended. Identify the flaws which are preventing to make the code work as intended.
+
+\begin{options}
+  \item{} The reset grad method to erase previous gradients needs to be added.
+  \item{} The fake loss should use fake\_labels instead of real\_labels.
+  \item{} fake\_images should be detached from the generator graph using \inlineimg{57.6pt}{w9_i008.png} before passing to the discriminator.
+  \item{} Ratio of the two losses should be taken to compute the final descriminator loss.
+\end{options}
+\srcans{a, b, c}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\qhead{13}{Source Q14; MCQ}
+\blockimg{445.0pt}{w9_i000.png}
+\begin{options}
+  \item{} Perplexity: Low BLEU: High FID: Low IS: High CLIP: High
+  \item{} Perplexity: High BLEU: High FID: High IS: Low CLIP: High
+  \item{} Perplexity: Low BLEU: Low FID: High IS: Low CLIP: Low
+  \item{} Perplexity: High BLEU: Low FID: Low IS: High CLIP: Low
+\end{options}
+\srcans{a}
+\newpage
+\examheading{2025 Nov23 Quiz-2}
+\qhead{14}{Source Q141; MCQ}
+\blockimg{445.0pt}{n_2025Sep_q2_007-050.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{300.8pt}{n_2025Sep_q2_007-052.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{304.6pt}{n_2025Sep_q2_007-054.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{302.1pt}{n_2025Sep_q2_007-057.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{300.8pt}{n_2025Sep_q2_007-059.png}
+\end{options}
+\srcans{c}
+\qhead{15}{Source Q142; MCQ}
+\blockimg{445.0pt}{n_2025Sep_q2_008-060.png}
+
+\begin{options}
+  \item{} Vanishing Gradients
+  \item{} Mode Collapse
+  \item{} Overfitting
+  \item{} Discriminator Saturation
+\end{options}
+\srcans{b}

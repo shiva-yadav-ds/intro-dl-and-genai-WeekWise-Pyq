@@ -1,0 +1,457 @@
+\examheading{2026 Sept13 ET (FN)}
+\qhead{1}{Source Q7; MCQ}
+\noindent What is the output of the given code?
+
+\blockimg{445.0pt}{n_2026May_fn_004-037.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nobreak\optimg{174.0pt}{n_2026May_fn_004-040.png}
+  \item{} \mbox{}\par\nobreak\optimg{174.0pt}{n_2026May_fn_004-042.png}
+  \item{} \mbox{}\par\nobreak\optimg{174.0pt}{n_2026May_fn_005-044.png}
+  \item{} \mbox{}\par\nobreak\optimg{174.0pt}{n_2026May_fn_005-046.png}
+\end{options}
+\srcans{a}
+\qhead{2}{Source Q8; MCQ}
+\noindent Consider the following two code snippets executed during the training of a sequence-to-sequence model.
+
+\noindent \textbf{Code A}
+
+\centredimg{188.2pt}{n_2026May_fn_005-047.png}
+\noindent \textbf{Code B}
+
+\centredimg{334.5pt}{n_2026May_fn_005-048.png}
+\noindent where:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item \inlineimg{39.7pt}{n_2026May_fn_005-049.png} represents the decoder's output scores (logits) for all words in the vocabulary.
+  \item \inlineimg{99.2pt}{n_2026May_fn_005-050.png} returns the predicted word (i.e., the word with the highest score).
+  \item \inlineimg{57.6pt}{n_2026May_fn_006-051.png} is the actual (ground-truth) target word at time step \inlineimg{10.2pt}{n_2026May_fn_006-052.png}.
+  \item \inlineimg{33.9pt}{n_2026May_fn_006-053.png} is the word fed as input to the decoder at the next time step.
+\end{itemize}
+\noindent Which of the following correctly identifies the two code snippets?
+
+\begin{options}
+  \item{} Code A $\rightarrow$ Teacher Forcing; Code B $\rightarrow$ Student Forcing
+  \item{} Code A $\rightarrow$ Teacher Forcing; Code B $\rightarrow$ A mixture of Teacher Forcing and Student Forcing
+  \item{} Code A $\rightarrow$ Student Forcing, Code B $\rightarrow$ Teacher Forcing
+  \item{} Both Code A and Code B perform Student Forcing
+  \item{} Both Code A and Code B perform Teacher Forcing
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2026 Sept13 ET (AN)}
+\qhead{3}{Source Q7; MCQ}
+\noindent Consider the following two code snippets executed during the training of a sequence-to-sequence model.
+
+\noindent \textbf{Code A}
+
+\centredimg{188.2pt}{n_2026May_an_004-039.png}
+\noindent \textbf{Code B}
+
+\centredimg{188.2pt}{n_2026May_an_005-040.png}
+\noindent where:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item \inlineimg{39.7pt}{n_2026May_an_005-041.png} represents the decoder's output scores (logits) for all words in the vocabulary.
+  \item \inlineimg{99.2pt}{n_2026May_an_005-042.png} returns the predicted word (i.e., the word with the highest score).
+  \item \inlineimg{39.7pt}{n_2026May_an_005-043.png} is the actual (ground-truth) target word at time step \inlineimg{10.2pt}{n_2026May_an_005-044.png}.
+  \item \inlineimg{33.9pt}{n_2026May_an_005-045.png} is the word fed as input to the decoder at the next time step.
+\end{itemize}
+\noindent Which of the following correctly identifies Code A and Code B?
+
+\begin{options}
+  \item{} Code A $\rightarrow$ Teacher Forcing; Code B $\rightarrow$ Student Forcing
+  \item{} Code A $\rightarrow$ Student Forcing; Code B $\rightarrow$ Teacher Forcing
+  \item{} Both Code A and Code B perform Teacher Forcing.
+  \item{} Neither Code A nor Code B performs Teacher Forcing.
+\end{options}
+\srcans{a}
+\qhead{4}{Source Q21; SA}
+\noindent We create a RNN as follows:
+
+\blockimg{445.0pt}{n_2026May_an_014-147.png}
+\noindent What is the output of the print statement of the code?
+\srcans{12}
+\newpage
+\examheading{2026 Aug16 Quiz-2}
+\qhead{5}{Source Q7; MCQ}
+\noindent Consider the following implementation of a RNN:
+
+\blockimg{445.0pt}{w6_i033.png}
+\noindent What is the output of the print statements?
+
+\begin{options}
+  \item{} \inlineimg{284.2pt}{w6_i034.png}
+  \item{} \inlineimg{284.2pt}{w6_i035.png}
+  \item{} \inlineimg{272.0pt}{w6_i036.png}
+  \item{} \inlineimg{248.3pt}{w6_i037.png}
+\end{options}
+\srcans{a}
+\qhead{6}{Source Q19; SA}
+\noindent Calculate the total number of parameters in the RNN implemented in the following code:
+
+\centredimg{174.0pt}{w6_i038.png}
+\srcans{5504}
+\qhead{7}{Source Q21; SA}
+\noindent Consider a Language Model which completes a sentence by generating the next words one by one following the given rule:
+
+\noindent \inlineimg{99.2pt}{n_2026May_q2_013-195.png}
+
+\noindent For the given sentence:
+
+\noindent ‘Mumbai is a beautiful coastal city’
+
+\noindent If the vocabulary size is 20, how many conditional probabilities are computed in total while generating the remaining words of the sentence? Assume “Mumbai” is already given as input.
+
+\srcans{100}
+\newpage
+\examheading{2026 May10 ET}
+\qhead{8}{Source Q6; MCQ}
+\noindent You are building a stock price prediction model with the following specifications:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Dataset: Historical stock prices with 5 features (Open, High, Low, Close, Volume)
+  \item Sequence length: You want to use the past 60 days to predict the next day’s closing price
+  \item Batch size: 32 samples per batch
+  \item Model architecture: Single RNN layer with 128 hidden units
+  \item Output: Single value (next day’s closing price)
+\end{itemize}
+\noindent The input data shape is:
+
+\noindent \inlineimg{241.3pt}{w6_i014.png} = \inlineimg{69.8pt}{w6_i015.png}
+
+\noindent Which of the following \inlineimg{51.8pt}{w6_i016.png} configurations is appropriate for this RNN layer?
+
+\begin{options}
+  \item{} \inlineimg{364.8pt}{w6_i017.png}
+  \item{} \inlineimg{369.9pt}{w6_i018.png}
+  \item{} \inlineimg{362.9pt}{w6_i019.png}
+  \item{} \inlineimg{368.6pt}{w6_i020.png}
+\end{options}
+\srcans{a}
+\qhead{9}{Source Q8; MCQ}
+\noindent Consider the following single-layer RNN:
+
+\centredimg{167.0pt}{w6_i021.png}
+\noindent You are told that the total number of learnable parameters in this RNN layer is 640. What is the value of the hidden size \inlineimg{11.5pt}{w6_i022.png}?
+
+\begin{options}
+  \item{} 10
+  \item{} 20
+  \item{} 30
+  \item{} 40
+\end{options}
+\srcans{b}
+\qhead{10}{Source Q9; MCQ}
+\noindent Consider a sequence model with the following configuration:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item \inlineimg{93.4pt}{w6_i023.png}
+  \item \inlineimg{99.2pt}{w6_i024.png}
+  \item \inlineimg{87.7pt}{w6_i025.png}
+  \item \inlineimg{69.8pt}{w6_i026.png}
+  \item \inlineimg{123.5pt}{w6_i027.png}
+\end{itemize}
+\noindent What are the total number of learnable parameters in:\\ 1. A GRU layer\\ 2. An LSTM layer
+
+\begin{options}
+  \item{} 3840, 5120
+  \item{} 1920, 2560
+  \item{} 6400, 8000
+  \item{} 1280, 2560
+\end{options}
+\srcans{a}
+\qhead{11}{Source Q10; MCQ}
+\noindent A sequence model uses Beam Search with:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Beam width \inlineimg{30.1pt}{w6_i028.png}
+  \item Log probabilities (natural log)
+  \item Sequence score = sum of log probabilities
+  \item Start token: \inlineimg{21.8pt}{w6_i029.png}
+\end{itemize}
+\noindent The model outputs the following conditional log probabilities:
+
+\centredimg{246.0pt}{w6_i030.png}
+\noindent After completing time step \inlineimg{27.5pt}{w6_i031.png}, which two sequences remain in the beam?
+
+\begin{options}
+  \item{} AD and AE
+  \item{} BD and CD
+  \item{} BD and BF
+  \item{} CD and CE
+\end{options}
+\srcans{c}
+\qhead{12}{Source Q12; MCQ}
+\noindent We build a decoder RNN from scratch with the following hyperparameters:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Batch\_size=32
+  \item Vocab\_size=28
+  \item Context\_length=10
+  \item Hidden\_size=64
+\end{itemize}
+\noindent The following code is used to create the hidden layer:
+
+\blockimg{445.0pt}{w6_i032.png}
+\noindent What will be the final dimension of the hidden layer?
+
+\begin{options}
+  \item{} 32x28
+  \item{} 32x64
+  \item{} 64x32
+  \item{} 28x64
+  \item{} 64x28
+  \item{} 32x10
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\qhead{13}{Source Q3; MCQ}
+\noindent Consider the sentence:
+
+\noindent “Data science is fun”
+
+\noindent In a bigram language model, which probability expression correctly represents the probability of the word “is”?
+
+\begin{options}
+  \item{} P(is | Data, science)
+  \item{} P(is | science)
+  \item{} P(is | fun)
+  \item{} P(is | science, fun)
+\end{options}
+\srcans{b}
+\qhead{14}{Source Q5; MCQ}
+\noindent Consider the following code representing a component of a traditional encoder decoder model which uses Bahdanau attention:
+
+\blockimg{445.0pt}{n_2026Jan_an_003-021.png}
+\noindent Which of the following completes the missing line?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{356.5pt}{n_2026Jan_an_003-025.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{355.8pt}{n_2026Jan_an_003-027.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{351.4pt}{n_2026Jan_an_003-029.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{352.0pt}{n_2026Jan_an_003-031.png}
+\end{options}
+\srcans{a}
+\qhead{15}{Source Q8; MCQ}
+\noindent You are training an RNN with batch\_size=32 on a dataset of 1050 sequences. You notice an error occurs at the end of every epoch. Which DataLoader fix resolves this?
+
+\blockimg{420.0pt}{n_2026Jan_an_005-044.png}
+
+\begin{options}
+  \item{} Set shuffle=False
+  \item{} Increase batch\_size to 64
+  \item{} Set drop\_last=True
+  \item{} Set num\_workers=0
+\end{options}
+\srcans{c}
+\qhead{16}{Source Q20; MSQ}
+\noindent Consider an encoder-decoder architecture trained using maximum likelihood for sequence generation.
+
+\noindent Which of the following statements are correct?
+
+\begin{options}
+  \item{} During training, the decoder may receive ground-truth tokens as inputs at subsequent time steps.
+  \item{} During inference, the decoder conditions on its own previously generated tokens.
+  \item{} Teacher forcing can be used during inference to give more accurate predictions.
+  \item{} Greedy decoding can be viewed as a special case of beam search with beam width \inlineimg{29.4pt}{n_2026Jan_an_010-167.png}.
+  \item{} Beam search trades computational cost for a broader exploration of possible output sequences.
+  \item{} Beam search guarantees recovery of the globally optimal sequence for any fixed beam width.
+\end{options}
+\srcans{a, b, d, e}
+\qhead{17}{Source Q22; MCQ}
+\noindent Consider the following single-layer RNN:
+
+\centredimg{186.8pt}{n_2026Jan_an_011-182.png}
+\noindent You are told that the total number of learnable parameters in this RNN layer is \inlineimg{25.6pt}{n_2026Jan_an_011-184.png}. Assume the hidden size is H = 20.
+
+\noindent What are the total number of learnable parameters in the below layers if the same configuration (same input size, same hidden size H = 20, \inlineimg{75.5pt}{n_2026Jan_an_011-186.png}, \inlineimg{57.6pt}{n_2026Jan_an_011-188.png}) is used?
+
+\noindent 1. A Bidirectional GRU\\
+2. A Bidirectional LSTM
+
+\begin{options}
+  \item{} \inlineimg{57.0pt}{n_2026Jan_an_012-191.png}
+  \item{} \inlineimg{57.0pt}{n_2026Jan_an_012-194.png}
+  \item{} \inlineimg{57.0pt}{n_2026Jan_an_012-197.png}
+  \item{} \inlineimg{63.4pt}{n_2026Jan_an_012-201.png}
+\end{options}
+\srcansnote{d}{the key multiplies the stated 1600 by 6 and by 8. With input size 10 and $H = 20$ this RNN has 640 parameters, so the real counts are 3840 and 5120, which no option gives.}
+\newpage
+\examheading{2026 Apr12 Quiz-2}
+\qhead{18}{Source Q7; MCQ}
+\noindent If Model A has cross-entropy loss = 2.0 and Model B has loss = 1.5, which model has lower perplexity?
+
+\begin{options}
+  \item{} Model A
+  \item{} Model B
+  \item{} Both equal
+  \item{} Insufficient Information
+\end{options}
+\srcans{b}
+\qhead{19}{Source Q8; MCQ}
+\noindent You are debugging three RNN models that are all struggling to learn from sequences of length T=20. Each model uses tanh activation (average derivative $\approx$ 0.4 during backprop). You examine the eigenvalues of their recurrent weight matrices W\_hh:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Model A (Sentiment Analysis): Eigenvalues of \inlineimg{22.4pt}{n_2026Jan_q2_006-046.png}: $\lambda$ = [3.2, 2.8, -2.1, 1.5, 0.9, 0.6, 0.3]
+  \item Model B (Language Modeling): Eigenvalues of \inlineimg{22.4pt}{n_2026Jan_q2_006-047.png}: $\lambda$ = [0.95, 0.88, 0.76, -0.65, 0.52, 0.41, 0.28]
+  \item Model C (Time Series Prediction): Eigenvalues of \inlineimg{22.4pt}{n_2026Jan_q2_006-048.png}: $\lambda$ = [0.45, 0.38, -0.31, 0.22, 0.15, 0.09, 0.05]
+\end{itemize}
+\noindent Which gradient behavior will each model exhibit?
+
+\begin{options}
+  \item{} Model A: Exploding, Model B: Near-Stable, Model C: Vanishing
+  \item{} Model A: Exploding, Model B: Exploding, Model C: Vanishing
+  \item{} Model A: Exploding, Model B: Vanishing, Model C: Vanishing
+  \item{} Model A: Near-Stable, Model B: Vanishing, Model C: Vanishing
+  \item{} Model A: Exploding, Model B: Near-Stable, Model C: Near-Stable
+\end{options}
+\srcans{c}
+\qhead{20}{Source Q9; MCQ}
+\noindent Consider the following code snippet:
+
+\blockimg{445.0pt}{w6_i004.png}
+\noindent What is the shape of \inlineimg{21.8pt}{w6_i005.png}?
+
+\begin{options}
+  \item{} (32, 10, 16)
+  \item{} (10, 32, 16)
+  \item{} (32, 16)
+  \item{} (2, 32, 16)
+  \item{} (2, 32, 10, 16)
+\end{options}
+\srcans{a}
+\noindent \textbf{Shared context (source entry E16)}\par\nobreak
+\noindent Consider the following reference sentence: Reference: machine learning is very fun
+
+\centredimg{386.0pt}{w6_i006.png}
+\noindent Answer the subquestions based on the given data.
+
+\qhead{21}{Source Q17; MCQ}
+\noindent \textbf{Prediction 1:}
+
+\noindent machine learning is fun fun
+
+\noindent What is the BLEU-1 score for the given prediction?
+
+\begin{options}
+  \item{} 1.000
+  \item{} 0.779
+  \item{} 0.800
+  \item{} 0.606
+\end{options}
+\srcans{c}
+\qhead{22}{Source Q18; MCQ}
+\noindent \textbf{Prediction 2:}
+
+\noindent machine learning is fun
+
+\noindent What is the BLEU-1 score for the given prediction?
+
+\begin{options}
+  \item{} 1.000
+  \item{} 0.779
+  \item{} 0.800
+  \item{} 0.606
+\end{options}
+\srcans{b}
+\noindent \textbf{Shared context (source entry E19)}\par\nobreak
+\noindent Consider the following PyTorch model:
+
+\centredimg{307.0pt}{w6_i007.png}
+\noindent Answer the subquestions based on the given data.
+
+\qhead{23}{Source Q19; MCQ}
+\noindent What is the total number of trainable parameters in the GRU layer?
+
+\begin{options}
+  \item{} 4,992
+  \item{} 4,864
+  \item{} 5,184
+  \item{} 5,568
+\end{options}
+\srcans{c}
+\qhead{24}{Source Q20; MCQ}
+\noindent What is the shape of \inlineimg{10.2pt}{w6_i008.png} in the forward pass if the shape of x is \inlineimg{69.8pt}{w6_i009.png}?
+
+\begin{options}
+  \item{} \inlineimg{64.0pt}{w6_i010.png}
+  \item{} \inlineimg{64.0pt}{w6_i011.png}
+  \item{} \inlineimg{64.0pt}{w6_i012.png}
+  \item{} \inlineimg{64.0pt}{w6_i013.png}
+\end{options}
+\srcans{c}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\qhead{25}{Source Q15; MCQ}
+\blockimg{445.0pt}{w6_i000.png}
+\begin{options}
+  \item{} 1.0
+  \item{} 0.75
+  \item{} 0.5
+  \item{} 0.6
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2025 Nov23 Quiz-2}
+\qhead{26}{Source Q143; MSQ}
+\blockimg{445.0pt}{n_2025Sep_q2_008-066.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{203.5pt}{n_2025Sep_q2_008-069.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{324.5pt}{n_2025Sep_q2_008-071.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{324.5pt}{n_2025Sep_q2_008-074.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{321.3pt}{n_2025Sep_q2_008-076.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{334.1pt}{n_2025Sep_q2_008-079.png}
+\end{options}
+\srcansnote{a, c, e}{in general (e) is not true. Perplexity goes above the vocabulary size when the model gives the true words less than uniform probability.}
+\qhead{27}{Source Q144; SA}
+\blockimg{445.0pt}{n_2025Sep_q2_009-080.png}
+\srcans{5}
+\qhead{28}{Source Q145; MCQ}
+\blockimg{445.0pt}{n_2025Sep_q2_009-081.png}
+
+\begin{options}
+  \item{} (10,8,32)
+  \item{} (10,28,8)
+  \item{} (28,10,8)
+  \item{} (8,10,28)
+\end{options}
+\srcans{c}
+\qhead{29}{Source Q146; SA}
+\blockimg{445.0pt}{n_2025Sep_q2_010-087.png}
+\srcansnote{0.02 to 0.03}{the range fits $P(\text{a}) = 3/28$ (count of \emph{a} over the 28-word vocabulary). With the usual $P(\text{a}) = 3/38$ (all 38 words) the result is about 0.0175.}
+\qhead{30}{Source Q147; MCQ}
+\blockimg{445.0pt}{n_2025Sep_q2_010-088.png}
+
+\begin{options}
+  \item{} 8.58
+  \item{} 2.15
+  \item{} 0.72
+  \item{} 4.71
+\end{options}
+\srcans{a}
+\qhead{31}{Source Q148; MCQ}
+\blockimg{445.0pt}{n_2025Sep_q2_011-094.png}
+
+\begin{options}
+  \item{} \inlineimg{46.7pt}{n_2025Sep_q2_011-096.png}
+  \item{} \inlineimg{121.0pt}{n_2025Sep_q2_011-098.png}
+  \item{} \inlineimg{125.4pt}{n_2025Sep_q2_011-101.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{232.3pt}{n_2025Sep_q2_011-103.png}
+\end{options}
+\srcans{c}
+\qhead{32}{Source Q154; MCQ}
+\blockimg{445.0pt}{n_2025Sep_q2_014-136.png}
+
+\begin{options}
+  \item{} Using mini-batch gradient descent with batch size = 32
+  \item{} Using stochastic gradient descent (SGD) with batch size = 1
+  \item{} Using batch gradient descent processing all samples at once
+  \item{} Using mini-batch gradient descent with batch size = 16
+\end{options}
+\srcans{b}
+\qhead{33}{Source Q155; SA}
+\blockimg{445.0pt}{n_2025Sep_q2_015-142.png}
+\srcans{-0.0001 to 0.0001}

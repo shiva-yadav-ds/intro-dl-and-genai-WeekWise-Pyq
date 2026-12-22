@@ -3,8 +3,8 @@
     {
       "id": 1,
       "topic": "Artificial Neural Networks (Theory)",
-      "count": 23,
-      "summary": "23 source questions mapped to Week 1, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "count": 24,
+      "summary": "24 source questions mapped to Week 1, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "Artificial neurons and network layers",
         "Activation and loss functions",
@@ -19,8 +19,8 @@
     {
       "id": 2,
       "topic": "Artificial Neural Networks (Practice)",
-      "count": 58,
-      "summary": "58 source questions mapped to Week 2, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "count": 65,
+      "summary": "65 source questions mapped to Week 2, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "Neural-network and tensor implementation",
         "Training, autograd and device handling",
@@ -51,8 +51,8 @@
     {
       "id": 4,
       "topic": "Modeling Vision: CNN (Practice)",
-      "count": 19,
-      "summary": "19 source questions mapped to Week 4, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "count": 21,
+      "summary": "21 source questions mapped to Week 4, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "CNN implementation and classification",
         "MNIST/FashionMNIST and image preprocessing",
@@ -83,8 +83,8 @@
     {
       "id": 6,
       "topic": "Modeling Sequential Data (Practice)",
-      "count": 26,
-      "summary": "26 source questions mapped to Week 6, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "count": 33,
+      "summary": "33 source questions mapped to Week 6, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "Sequence-model implementation",
         "Text generation and time-series prediction",
@@ -99,8 +99,8 @@
     {
       "id": 7,
       "topic": "Generative AI for Vision: VAEs and GANs",
-      "count": 8,
-      "summary": "8 source questions mapped to Week 7, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "count": 9,
+      "summary": "9 source questions mapped to Week 7, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "Autoencoders and variational modeling",
         "GAN architecture and equilibrium",
@@ -116,7 +116,7 @@
       "id": 8,
       "topic": "Generative AI for Vision: Diffusion Models",
       "count": 1,
-      "summary": "1 source questions mapped to Week 8, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "summary": "1 source question mapped to Week 8, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "Diffusion probabilistic models",
         "Forward noising",
@@ -131,8 +131,8 @@
     {
       "id": 9,
       "topic": "Generative AI for Vision (Practice)",
-      "count": 10,
-      "summary": "10 source questions mapped to Week 9, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "count": 15,
+      "summary": "15 source questions mapped to Week 9, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "GAN implementation and training diagnostics",
         "Image generation",
@@ -147,8 +147,8 @@
     {
       "id": 10,
       "topic": "Large Language Models: Transformer Architecture",
-      "count": 26,
-      "summary": "26 source questions mapped to Week 10, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "count": 41,
+      "summary": "41 source questions mapped to Week 10, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "Embeddings and tokenization",
         "Attention, causal masks and positional encoding",
@@ -163,8 +163,8 @@
     {
       "id": 11,
       "topic": "Large Language Models: Encoder, Decoder and Encoder-Decoder Models",
-      "count": 3,
-      "summary": "3 source questions mapped to Week 11, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "count": 5,
+      "summary": "5 source questions mapped to Week 11, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "BERT, GPT and encoder-decoder model families",
         "Text generation and translation",
@@ -179,8 +179,8 @@
     {
       "id": 12,
       "topic": "Large Language Models (Practice)",
-      "count": 8,
-      "summary": "8 source questions mapped to Week 12, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
+      "count": 10,
+      "summary": "10 source questions mapped to Week 12, with complete statements, options, formulas, diagrams and any required shared context. Coverage reflects the supplied papers; not every syllabus subtopic has an available question.",
       "topics": [
         "Prompting and prompt fine-tuning",
         "Applied LLM pipelines",

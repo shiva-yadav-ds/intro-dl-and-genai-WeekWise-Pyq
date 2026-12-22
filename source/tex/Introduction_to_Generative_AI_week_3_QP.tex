@@ -1,0 +1,361 @@
+\examheading{2026 Nov15 Quiz-1}
+\qhead{1}{Source Q4; MCQ}
+\noindent Consider the following code:
+
+\blockimg{431.9pt}{n_2026Sep_q1_003-020.png}
+\noindent What is the receptive field of a single neuron in the second convolutional layer with respect to the original input image?
+
+\begin{options}
+  \item{} 3 x 3
+  \item{} 5 x 5
+  \item{} 7 x 7
+  \item{} 9 x 9
+\end{options}
+\srcans{b}
+\qhead{2}{Source Q5; MCQ}
+\noindent Consider the following statements about encoder-decoder segmentation networks such as U-Net:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item \textbf{I.} The encoder progressively reduces the spatial resolution while increasing the number of channels, capturing \emph{what} is in the image.
+  \item \textbf{II.} The decoder progressively upsamples the low-resolution feature maps to produce a full-resolution, per-pixel segmentation map.
+  \item \textbf{III.} The decoder alone is enough to recover exact object boundaries, so U-Net does not need skip connections.
+  \item \textbf{IV.} Skip connections supply fine spatial detail (edges, exact boundaries) that was lost by downsampling in the encoder.
+\end{itemize}
+\noindent Which of the following options lists \textbf{all} the true statements and \textbf{only} the true statements?
+
+\begin{options}
+  \item{} I, II and III only
+  \item{} I, II and IV only
+  \item{} II, III and IV only
+  \item{} I, II, III and IV
+\end{options}
+\srcans{b}
+\qhead{3}{Source Q7; MCQ}
+\noindent Consider the following PyTorch code:
+
+\centredimg{237.0pt}{n_2026Sep_q1_005-037.png}
+\noindent What will be the output of the print statement?
+
+\begin{options}
+  \item{} torch.Size([16, 8, 15, 15])
+  \item{} torch.Size([16, 5, 16, 16])
+  \item{} torch.Size([16, 8, 14, 14])
+  \item{} torch.Size([16, 3, 15, 14])
+\end{options}
+\srcans{a}
+\qhead{4}{Source Q11; MSQ}
+\noindent A U-Net is built as follows:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item every 3$\times$3 convolution uses \inlineimg{57.6pt}{n_2026Sep_q1_008-064.png}, so it keeps the height and width unchanged;
+  \item the encoder has four \inlineimg{93.4pt}{n_2026Sep_q1_008-065.png} layers, each mapping a size \inlineimg{11.5pt}{n_2026Sep_q1_008-066.png} to \inlineimg{34.6pt}{n_2026Sep_q1_008-067.png};
+  \item the decoder has four \hfil\penalty0\hfilneg \inlineimg{289.9pt}{n_2026Sep_q1_008-068.png} upsampling layers, each exactly doubling the height and width;
+  \item after each upsampling, the result is concatenated along the channel dimension ( \hfil\penalty0\hfilneg \inlineimg{129.3pt}{n_2026Sep_q1_008-069.png}) with the encoder feature map of the same level, which requires both maps to have the same height and width.
+\end{itemize}
+\noindent No other layer changes the spatial size. For which square input size(s) \inlineimg{37.8pt}{n_2026Sep_q1_008-070.png} does the forward pass run \textbf{without error}?
+
+\begin{options}
+  \item{} 256
+  \item{} 100
+  \item{} 224
+  \item{} 572
+  \item{} 96
+\end{options}
+\srcans{a, c, e}
+\qhead{5}{Source Q12; MSQ}
+\noindent VGGNet replaced large kernels with stacks of 3$\times$3 convolutions. Consider this 3-layer block:
+
+\blockimg{445.0pt}{n_2026Sep_q1_009-079.png}
+\noindent In every option below, consider a neuron in the output of the \textbf{third} convolution that lies away from the image border. Which of the following statements is/are \textbf{true}?
+
+\begin{options}
+  \item{} If the second convolution used \inlineimg{51.8pt}{n_2026Sep_q1_009-082.png} instead of \inlineimg{51.8pt}{n_2026Sep_q1_009-083.png}, the receptive field of a third-convolution output neuron would be 7$\times$7, the same as that of a single 7$\times$7 convolution applied directly to the image.
+  \item{} With the code exactly as written (\inlineimg{51.8pt}{n_2026Sep_q1_009-086.png} in the second convolution), the receptive field of a third-convolution output neuron is 9$\times$9.
+  \item{} Compared with using \inlineimg{51.8pt}{n_2026Sep_q1_009-088.png} in the second convolution, the \inlineimg{51.8pt}{n_2026Sep_q1_009-089.png} setting makes the receptive field of a third-convolution output neuron smaller, because it skips input positions.
+  \item{} For these exact channel sizes (3 $\rightarrow$ 16 $\rightarrow$ 32 $\rightarrow$ 64), a single \hfil\penalty0\hfilneg \inlineimg{254.1pt}{n_2026Sep_q1_009-092.png} has \textbf{fewer} learnable parameters than the three-layer block.
+\end{options}
+\srcans{a, b, d}
+\qhead{6}{Source Q15; SA}
+\noindent The GoogLeNet Inception module runs 1$\times$1, 3$\times$3 and 5$\times$5 convolutions and a 3$\times$3 max-pool in parallel on the same input, uses 1$\times$1 convolutions as bottlenecks, and joins the branches by depth concatenation. Given below is one implementation of inception module.
+
+\blockimg{445.0pt}{n_2026Sep_q1_011-095.png}
+\noindent What is going to be the output value?
+\srcans{163696}
+\qhead{7}{Source Q16; SA}
+\noindent An input feature map is of dimension 4x4. A 3X3 max-pooling layer with stride 2 and padding 1 is applied.
+
+\noindent What are the number of elements in the output feature map?
+\srcans{4}
+\newpage
+\examheading{2026 Sept13 ET (FN)}
+\qhead{8}{Source Q6; MCQ}
+\noindent A CNN contains the following two layers with the kernel sizes shown below:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Conv1: 3x3, stride 1
+  \item MaxPool: 2x2, stride 2
+\end{itemize}
+\noindent Find the receptive field of a neuron after pooling.
+
+\begin{options}
+  \item{} 2x2
+  \item{} 3x3
+  \item{} 4x4
+  \item{} 5x5
+\end{options}
+\srcans{c}
+\newpage
+\examheading{2026 Sept13 ET (AN)}
+\qhead{9}{Source Q2; MCQ}
+\noindent Assume that the shape of the input image is 32 x 32 x 100. A 1x1 convolution with 50 filters is applied. How many learnable weights will be present (excluding biases)?
+
+\begin{options}
+  \item{} 50
+  \item{} 100
+  \item{} 500
+  \item{} 5000
+\end{options}
+\srcans{d}
+\newpage
+\examheading{2026 Aug16 Quiz-2}
+\qhead{10}{Source Q13; MSQ}
+\noindent Which of the following increase(s) the output size?
+
+\begin{options}
+  \item{} Increasing kernel size
+  \item{} Increasing padding
+  \item{} Increasing stride
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2026 July19 Quiz-1}
+\qhead{11}{Source Q3; SA}
+\noindent A BatchNorm layer is applied to the output of a convolutional layer. The output feature map has dimensions: \inlineimg{96.6pt}{n_2026May_q1_003-006.png}
+
+\noindent where:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item 32 = Batch size (number of images in the mini-batch)
+  \item 28 = Height of each feature map
+  \item 28 = Width of each feature map
+  \item 64 = Number of channels
+\end{itemize}
+\noindent How many learnable parameters does this BatchNorm layer contain?
+
+\srcans{128}
+\qhead{12}{Source Q7; MCQ}
+\noindent An input image of size 32$\times$32 is passed through a CNN containing three convolution layers:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Conv1: 3x3, stride 1
+  \item Conv2: 3x3, stride 1
+  \item Conv3: 3x3, stride 1
+\end{itemize}
+\noindent Find the receptive field of a neuron in Conv3.
+
+\begin{options}
+  \item{} 3x3
+  \item{} 4x4
+  \item{} 5x5
+  \item{} 6x6
+  \item{} 7x7
+  \item{} 8x8
+\end{options}
+\srcans{e}
+\qhead{13}{Source Q8; MCQ}
+\noindent For a convolution layer, suppose the input feature map has size 28x28x64. A 1x1 convolution with 32 filters is applied to it. What will be the output size? (Assume stride = 1 and no padding.)
+
+\begin{options}
+  \item{} 28x28x64
+  \item{} 28x28x32
+  \item{} 32x32x28
+  \item{} 64x64x32
+\end{options}
+\srcans{b}
+\qhead{14}{Source Q9; MCQ}
+\noindent A convolution operation is applied to an input image of size 64x64 using a single 3x3 filter. The convolution uses:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Kernel size = 3x3
+  \item Padding = 1
+  \item Stride = 1
+\end{itemize}
+\noindent What will be the size of the output feature map produced by this filter?
+
+\begin{options}
+  \item{} 62x62
+  \item{} 64x64
+  \item{} 66x66
+  \item{} 60x60
+\end{options}
+\srcans{b}
+\qhead{15}{Source Q16; MCQ}
+\noindent In deep CNN architectures like VGGNet, multiple 3$\times$3 convolutional layers are stacked instead of using a single large kernel (e.g.,7$\times$7).
+
+\noindent Which of the following statements best explains the advantage of this design choice?
+
+\begin{options}
+  \item{} It increases the receptive field and parameter count simultaneously, improving representational power.
+  \item{} It provides a similar effective receptive field as a larger kernel while introducing more non-linearities and fewer parameters.
+  \item{} It reduces the receptive field size, but compensates with more skip connections to retain context.
+  \item{} It limits model depth to avoid overfitting by reducing the total number of convolutional layers.
+\end{options}
+\srcans{b}
+\qhead{16}{Source Q17; MCQ}
+\noindent A CNN produces an output feature map of size 10x10x64. Global Average Pooling (GAP) is applied to this feature map. What is the dimension of the output after applying the GAP?
+
+\begin{options}
+  \item{} 10$\times$10$\times$64
+  \item{} 1$\times$1$\times$64
+  \item{} 1$\times$1$\times$1
+  \item{} 64$\times$64$\times$64
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\qhead{17}{Source Q16; MSQ}
+\noindent Select the correct statement(s) regarding a CNN:
+
+\begin{options}
+  \item{} Increasing the number of kernels proportionately increases the size of the output feature map.
+  \item{} Increasing the number of kernels proportionately decreases the size of the output feature map.
+  \item{} Low padding and high stride are the ideal combination if we want to minimize the reduction of the feature map size.
+  \item{} Low padding and high stride are the ideal combination if we want to maximize the reduction of the feature map size.
+\end{options}
+\srcans{d}
+\newpage
+\examheading{2026 Apr12 Quiz-2}
+\qhead{18}{Source Q11; MCQ}
+\noindent A \inlineimg{53.8pt}{n_2026Jan_q2_007-064.png} input image is processed by a \inlineimg{28.2pt}{n_2026Jan_q2_007-065.png} convolutional layer with a stride of \inlineimg{16.6pt}{n_2026Jan_q2_007-066.png}.
+
+\noindent The framework is configured to use \textbf{“same” padding}.
+
+\noindent What is the spatial height (or width) of the output feature map?
+
+\begin{options}
+  \item{} \inlineimg{41.0pt}{w3_i009.png}
+  \item{} \inlineimg{41.0pt}{w3_i010.png}
+  \item{} \inlineimg{41.0pt}{w3_i011.png}
+  \item{} \inlineimg{41.0pt}{w3_i012.png}
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2026 Mar15 Quiz-1}
+\qhead{19}{Source Q6; MCQ}
+\noindent You are given a dataset of 10 $\times$ 10 grayscale images. Your goal is to build a 5-class classifier.
+
+\noindent You have to adopt one of the following two options:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Model A: The input is flattened into a 100-dimensional vector, followed by a fully-connected layer with 5 neurons (without bias).
+  \item Model B: The input is directly given to a convolutional layer with five 10 $\times$ 10 filters. (without bias)
+\end{itemize}
+\noindent Suppose you make your choice on the basis of the number of parameters in the models:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Let \inlineimg{21.8pt}{n_2026Jan_q1_006-034.png} = number of parameters in Model A .
+  \item Let \inlineimg{21.8pt}{n_2026Jan_q1_006-036.png} = number of parameters in Model B .
+\end{itemize}
+\noindent Which of the following is correct?
+
+\begin{options}
+  \item{} p\_A > p\_B
+  \item{} p\_A = p\_B
+  \item{} p\_A < p\_B
+\end{options}
+\srcans{b}
+\qhead{20}{Source Q9; MCQ}
+\noindent An input volume has shape 6x6x2 (height=6, width=6, depth=2 channels). Perform the following two steps on it.
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Step 1: Apply 2x2 Max Pooling with stride=2
+  \item Step 2: Then, apply 1x1 Convolution with 4 filters.
+\end{itemize}
+\noindent What is the shape of the final output volume?
+
+\begin{options}
+  \item{} 3x3x2
+  \item{} 3x3x4
+  \item{} 6x6x4
+  \item{} 3x3x8
+\end{options}
+\srcans{b}
+\qhead{21}{Source Q10; MCQ}
+\noindent In an Inception module, four parallel paths produce outputs of shapes:
+
+\noindent 28x28x64, 28x28x128, 28x28x32, and 28x28x32.
+
+\noindent After concatenation, what is the output shape?
+
+\begin{options}
+  \item{} 112$\times$28$\times$128
+  \item{} 28$\times$112$\times$256
+  \item{} 28$\times$28$\times$256
+  \item{} 112$\times$112$\times$256
+\end{options}
+\srcans{c}
+\qhead{22}{Source Q11; MCQ}
+\noindent A CNN produces an output feature map of size 7x7x512, which is followed by Global Average Pooling (GAP) and then a fully connected layer with 10 output classes.
+
+\noindent Which of the following statements is correct?
+
+\begin{options}
+  \item{} GAP converts the feature map into a 49 $\times$ 512 vector before classification
+  \item{} GAP produces a 512-dimensional vector, resulting in 5120 trainable parameters in the final layer
+  \item{} GAP produces a 7 $\times$ 7 $\times$ 1 feature map, followed by a 10-unit fully connected layer
+  \item{} GAP increases the number of parameters compared to flattening
+\end{options}
+\srcans{b}
+\qhead{23}{Source Q14; MCQ}
+\noindent An input feature map of size 32x32 is convolved using SAME padding in the following two independent cases:
+
+\noindent Case I:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Filter size: 5x5
+  \item Stride: 1
+\end{itemize}
+\noindent Case II:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Filter size: 3x3
+  \item Stride: 1
+\end{itemize}
+\noindent What amount of padding is applied on each side (top, bottom, left, right) in Case I and Case II, respectively?
+
+\begin{options}
+  \item{} Case I: 2 pixels, Case II: 1 pixel
+  \item{} Case I: 1 pixel, Case II: 2 pixels
+  \item{} Case I: 2 pixels, Case II: 0 pixels
+  \item{} Case I: 4 pixels, Case II: 2 pixels
+\end{options}
+\srcans{a}
+\qhead{24}{Source Q15; SA}
+\noindent Consider an input image of size 12x12x4. In the convolution layer a single filter of size 12 x 12 is passed to the image.
+
+\noindent Now consider the image is resized to 14x14x4. How many additional parameters will be added to the convolution layer?
+
+\srcans{0}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\qhead{25}{Source Q11; SA}
+\noindent A single Inception module has four parallel branches. After their respective convolutions, the branches produce feature maps with 64, 128, 32, and 32 channels. What is the total number of channels in the module’s output feature map?
+
+\srcans{256}
+\newpage
+\examheading{2025 Oct26 Quiz-1}
+\noindent Note: In all the questions, assume necessary imports wherever applicable.
+
+\noindent \textbf{Shared context (source entry E23)}\par\nobreak
+\noindent Based on the above data, answer the given subquestions.
+
+\blockimg{445.0pt}{w3_i000.png}
+\qhead{26}{Source Q97; SA}
+\centredimg{292.0pt}{w3_i001.png}
+\srcans{1}
+\qhead{27}{Source Q98; SA}
+\centredimg{293.0pt}{w3_i002.png}
+\srcans{2}
+\qhead{28}{Source Q99; SA}
+\centredimg{257.0pt}{w3_i003.png}
+\srcans{192}

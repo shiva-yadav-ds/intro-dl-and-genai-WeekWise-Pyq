@@ -1,0 +1,113 @@
+\examheading{2026 Sept13 ET (FN)}
+\qhead{1}{Source Q4; MCQ}
+\noindent In RAG, a user asks a question using words that are very different from those used in the relevant document, but the underlying meaning is similar. Why can embedding-based retrieval still identify the relevant chunk?
+
+\begin{options}
+  \item{} Embeddings represent semantic information in a vector space, allowing similarity to be measured beyond exact word matching.
+  \item{} The underlying LLM extracts the keywords and their synonyms from the user's query.
+  \item{} FAISS automatically rewrites the query using the document's vocabulary.
+  \item{} The LLM searches the original document directly.
+\end{options}
+\srcans{a}
+\newpage
+\examheading{2026 Sept13 ET (AN)}
+\qhead{2}{Source Q14; MSQ}
+\noindent Which of the following statements is/are correct with respect to RAG and fine-tuning?
+
+\begin{options}
+  \item{} RAG changes the model's parameters, while fine-tuning does not.
+  \item{} RAG supplies relevant external information as context at inference time, whereas fine-tuning involves updating model parameters using training data.
+  \item{} Fine-tuning supplies relevant external information as context at inference time, whereas RAG involves updating model parameters using training data.
+  \item{} Fine-tuning is required before a vector store can be used.
+  \item{} RAG is pre-requisite step for performing fine-tuning.
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2026 May10 ET}
+\qhead{3}{Source Q4; MSQ}
+\noindent Consider the following RAG pipeline:
+
+\centredimg{269.0pt}{w12_i004.png}
+\noindent Which of the following is/are true?
+
+\begin{options}
+  \item{} The pipeline is incomplete as a RAG generation pipeline because no LLM is present to generate the final response.
+  \item{} The retriever and formatter will still be executed as part of the pipeline.
+  \item{} The pipeline correctly performs retrieval-augmented generation.
+  \item{} The pipeline behaves exactly the same as a complete RAG pipeline with an LLM.
+\end{options}
+\srcans{a, b}
+\qhead{4}{Source Q19; MCQ}
+\noindent Consider a RAG application (uses chunking and cosine similarity to compare chunks).
+
+\noindent The input query to the RAG is given who’s embedding vector is as follows: [1,0.5,1]
+
+\noindent The vector store contains 3 chunk embeddings as follows:
+
+\noindent C1 = [0,1,0.9]\\
+C2 = [1,1,1]\\
+C3 = [0.2,0,0.5]
+
+\noindent Which chunk will be retrieved when the RAG application executes the input query?
+
+\begin{options}
+  \item{} C1
+  \item{} C2
+  \item{} C3
+  \item{} C1 and C2 are equally likely.
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\qhead{5}{Source Q25; SA}
+\noindent A model is fine-tuned with the following configuration:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item dataset\_size = 2048
+  \item batch\_size = 16
+  \item epochs = 2
+\end{itemize}
+\noindent Assuming the optimizer performs exactly one update after a fixed number of gradient accumulation steps and 64 updates are performed, how many gradient accumulation steps were used during training?
+\srcans{4}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\qhead{6}{Source Q26; MCQ}
+\blockimg{445.0pt}{w12_i000.png}
+\begin{options}
+  \item{} Prevents repeated chunks
+  \item{} Ensures continuity of information between chunks
+  \item{} Reduces the total number of chunks
+  \item{} Removes unwanted tokens during splitting
+\end{options}
+\srcans{b}
+\qhead{7}{Source Q27; MCQ}
+\blockimg{445.0pt}{w12_i001.png}
+\begin{options}
+  \item{} A retriever that always returns 4 random chunks
+  \item{} A retriever that filters chunks with metadata length < 4
+  \item{} A retriever that searches only in the first 4 chunks
+  \item{} A retriever that returns the top-4 most similar chunks
+\end{options}
+\srcans{d}
+\qhead{8}{Source Q29; SA}
+\noindent Suppose there is RAG system containing a 100 page document with 10000 lines in total and it is segmented into 10 chunks, how many semantic search matches will be performed when a query enters the RAG system?
+
+\srcans{10}
+\qhead{9}{Source Q30; MCQ}
+\blockimg{445.0pt}{w12_i002.png}
+\begin{options}
+  \item{} A list where each element is the text of one page
+  \item{} A single long string containing the text of all pages combined, with no separators added
+  \item{} Separate blocks of text with automatic page breaks inserted between pages
+  \item{} A dictionary mapping page numbers to extracted page text
+\end{options}
+\srcans{b}
+\qhead{10}{Source Q32; MCQ}
+\blockimg{445.0pt}{w12_i003.png}
+\begin{options}
+  \item{} Only retriever and format\_docs
+  \item{} retriever | format\_docs runs in parallel with RunnablePassthrough()
+  \item{} prompt\_template runs in parallel with llm
+  \item{} Nothing runs in parallel; the entire chain is sequential
+\end{options}
+\srcans{b}

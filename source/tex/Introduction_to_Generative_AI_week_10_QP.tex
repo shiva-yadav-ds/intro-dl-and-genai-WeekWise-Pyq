@@ -1,0 +1,521 @@
+\examheading{2026 Sept13 ET (FN)}
+\qhead{1}{Source Q9; MCQ}
+\noindent Two students implement masked self-attention as follows.
+
+\noindent \textbf{Student A}
+
+\centredimg{341.2pt}{n_2026May_fn_006-060.png}
+\noindent \textbf{Student B}
+
+\centredimg{341.2pt}{n_2026May_fn_006-061.png}
+\noindent Whose implementation is correct?
+
+\begin{options}
+  \item{} Only Student A
+  \item{} Only Student B
+  \item{} Both Student A and Student B
+  \item{} Neither Student A nor Student B
+\end{options}
+\srcans{b}
+\qhead{2}{Source Q10; MCQ}
+\noindent Which of the following correctly indicates the attention mechanisms used in the \textbf{encoder} and \textbf{decoder} of a Transformer?
+
+\begin{options}
+  \item{} \mbox{}\par\nobreak\optimg{288.8pt}{n_2026May_fn_007-068.png}
+  \item{} \mbox{}\par\nobreak\optimg{208.5pt}{n_2026May_fn_007-070.png}
+  \item{} \mbox{}\par\nobreak\optimg{327.0pt}{n_2026May_fn_007-072.png}
+  \item{} \mbox{}\par\nobreak\optimg{201.8pt}{n_2026May_fn_007-074.png}
+  \item{} \mbox{}\par\nobreak\optimg{362.2pt}{n_2026May_fn_007-077.png}
+\end{options}
+\srcans{e}
+\qhead{3}{Source Q12; MCQ}
+\noindent Suppose the scaling step below is removed entirely, so \inlineimg{46.1pt}{n_2026May_fn_008-084.png} is used directly as computed by the dot product, with no division by \inlineimg{28.2pt}{n_2026May_fn_008-085.png}:
+
+\centredimg{383.2pt}{n_2026May_fn_008-086.png}
+\noindent What is the most likely consequence during training, especially as \inlineimg{57.6pt}{n_2026May_fn_008-087.png} (the dimensionality of the Key/Query/Value projections for a single attention head) increases?
+
+\begin{options}
+  \item{} No meaningful effect - softmax normalizes the output regardless of input scale.
+  \item{} The model would no longer be able to apply the causal mask correctly.
+  \item{} Training would fail immediately with a shape mismatch error.
+  \item{} The dot products tend to grow larger in magnitude, causing the attention weights to overflow past 1.0 and violate the softmax probability constraint, which triggers a runtime normalization error.
+  \item{} The dot products tend to grow larger in magnitude, pushing softmax into saturated regions where the output is nearly one-hot and gradients through the attention weights become very small, making learning harder.
+\end{options}
+\srcans{e}
+\qhead{4}{Source Q14; MCQ}
+\noindent Consider a transformer with an embedding dimension of 20 and 2 attention heads. For a sequence containing 8 tokens, what are the correct dimensions of \inlineimg{33.9pt}{n_2026May_fn_009-104.png}, \inlineimg{21.8pt}{n_2026May_fn_009-105.png}, and the attention score matrix for a single attention head?
+
+\begin{options}
+  \item{} \mbox{}\par\nobreak\optimg{138.8pt}{n_2026May_fn_009-107.png}
+  \item{} \mbox{}\par\nobreak\optimg{132.0pt}{n_2026May_fn_010-109.png}
+  \item{} \mbox{}\par\nobreak\optimg{138.8pt}{n_2026May_fn_010-111.png}
+  \item{} \mbox{}\par\nobreak\optimg{132.0pt}{n_2026May_fn_010-113.png}
+  \item{} \mbox{}\par\nobreak\optimg{132.0pt}{n_2026May_fn_010-116.png}
+\end{options}
+\srcans{e}
+\qhead{5}{Source Q15; MCQ}
+\noindent Suppose the sequence length of input passed to a transformer is doubled from 128 to 256 while keeping all other hyperparameters fixed. Approximately how does the computational cost of self-attention change?
+
+\begin{options}
+  \item{} Doubles
+  \item{} Triples
+  \item{} Quadruples
+  \item{} Remains unchanged
+\end{options}
+\srcans{c}
+\qhead{6}{Source Q19; MSQ}
+\noindent Which of the following will increase the trainable parameters in a transformer?
+
+\begin{options}
+  \item{} Increasing vocabulary size
+  \item{} Using fixed sinusoidal positional embeddings
+  \item{} Increasing the number of layers.
+  \item{} None of these
+\end{options}
+\srcans{a, c}
+\qhead{7}{Source Q22; MSQ}
+\noindent A ViT processes colourful (RGB) images of resolution 96 x 96 pixels per channel. The image is split into non-overlapping 8 x 8 patches, and each flattened patch is projected by a single shared linear layer to a 128-dimensional embedding. Ignoring biases, select all the correct statement(s).
+
+\begin{options}
+  \item{} The number of patches produced from one image is 156.
+  \item{} The projection layer contains 24,576 weights across all patches.
+  \item{} The projection layer contains 3,538,944 weights (since the layer is applied to every patch).
+  \item{} Each patch flattens to a raw pixel vector of length 64.
+  \item{} The projection layer contains 8,192 weights across all patches.
+  \item{} The projection layer contains 18,432 weights across all patches.
+\end{options}
+\srcans{b}
+\qhead{8}{Source Q24; SA}
+\noindent An LLM uses trainable positional embeddings. The positional embedding matrix contains 1000 parameters. The vocabulary size is 64 and the context length is 20. Find the number of parameters in the word embedding matrix for the given model.
+\srcans{3200}
+\newpage
+\examheading{2026 Sept13 ET (AN)}
+\qhead{9}{Source Q3; MCQ}
+\noindent Consider the following statements about the Transformer architecture.
+
+\noindent 1. The encoder uses self-attention.\\
+2. The encoder uses masked self-attention.\\
+3. The decoder uses masked self-attention.\\
+4. The decoder uses cross-attention.\\
+5. The encoder uses cross-attention.
+
+\noindent Which of the following is correct?
+
+\begin{options}
+  \item{} 1 and 2 only
+  \item{} 1, 3 and 4 only
+  \item{} 2, 3 and 4 only
+  \item{} 1, 2, 3 and 4
+  \item{} 1, 3 and 5 only
+  \item{} 1, 2, 3, 4 and 5
+\end{options}
+\srcans{b}
+\qhead{10}{Source Q9; MCQ}
+\noindent Three students implement masked self-attention as follows.
+
+\noindent \textbf{Student A}
+
+\centredimg{341.2pt}{n_2026May_an_006-056.png}
+\noindent \textbf{Student B}
+
+\centredimg{341.2pt}{n_2026May_an_006-057.png}
+\noindent \textbf{Student C}
+
+\centredimg{341.2pt}{n_2026May_an_006-058.png}
+\noindent Which of the following students has correctly implemented masked self-attention?
+
+\begin{options}
+  \item{} Only Student A
+  \item{} Only Student B
+  \item{} Students A and C
+  \item{} Students B and C
+\end{options}
+\srcans{a}
+\qhead{11}{Source Q10; MCQ}
+\noindent Suppose the residual connections in the transformer block are removed, so the forward pass becomes:
+
+\blockimg{445.0pt}{n_2026May_an_007-064.png}
+\noindent What is the most likely consequence of this change as more transformer blocks (\inlineimg{51.8pt}{n_2026May_an_007-065.png}) are stacked?
+
+\begin{options}
+  \item{} No meaningful effect - LayerNorm already keeps activations well-scaled, so the residual path is redundant.
+  \item{} Gradients have no direct path back to earlier layers, so as depth increases they must propagate entirely through each sub-layer's transformation, making them prone to vanishing or exploding and the network much harder to optimize.
+  \item{} The model would no longer be able to apply the causal mask correctly, since masking depends on the residual stream.
+  \item{} Training would fail immediately with a shape mismatch error, since the residual connection is required to keep tensor dimensions consistent.
+  \item{} Gradients have no direct path back to earlier layers, which causes the attention weights to exceed valid probability values and produces NaN losses within the first few training iterations.
+\end{options}
+\srcans{b}
+\qhead{12}{Source Q12; MCQ}
+\noindent Consider a Transformer with an embedding dimension of 24 and 4 attention heads. For a sequence containing 10 tokens, what are the correct dimensions of query, key, and the attention score matrix for a single attention head?
+
+\begin{options}
+  \item{} \mbox{}\par\nobreak\optimg{138.8pt}{n_2026May_an_008-079.png}
+  \item{} \mbox{}\par\nobreak\optimg{138.8pt}{n_2026May_an_008-081.png}
+  \item{} \mbox{}\par\nobreak\optimg{125.2pt}{n_2026May_an_008-083.png}
+  \item{} \mbox{}\par\nobreak\optimg{138.8pt}{n_2026May_an_009-086.png}
+  \item{} \mbox{}\par\nobreak\optimg{138.8pt}{n_2026May_an_009-088.png}
+\end{options}
+\srcans{d}
+\qhead{13}{Source Q15; MSQ}
+\noindent Consider the following attention score matrix for a sequence of 4 tokens:
+
+\centredimg{201.8pt}{n_2026May_an_011-105.png}
+\noindent A causal mask is applied before softmax. Which of the following row(s) will have exactly one non-zero attention probability after softmax?
+
+\begin{options}
+  \item{} Row 1
+  \item{} Row 2
+  \item{} Row 3
+  \item{} Row 4
+\end{options}
+\srcans{a}
+\qhead{14}{Source Q18; MSQ}
+\noindent Which of the following are \textbf{false} for a transformer?
+
+\begin{options}
+  \item{} Attention can be multi-headed.
+  \item{} Attention computation is sequential across heads
+  \item{} Attention computation is parallel across layers.
+  \item{} Attention scores matrix is of the shape \inlineimg{69.8pt}{n_2026May_an_013-133.png} (T is the context length and d\_model is the embedding dimension)
+\end{options}
+\srcans{b, c, d}
+\qhead{15}{Source Q20; MSQ}
+\noindent A ViT processes grayscale images of resolution 128 x 128 pixels, split into non-overlapping 16 x 16 patches. Each flattened patch is projected by a single shared linear layer to a 256-dimensional embedding, and a learnable [CLS] token is prepended before the Transformer encoder. Ignoring biases, select all correct statements.
+
+\begin{options}
+  \item{} Each flattened patch has length 768.
+  \item{} The projection layer contains 65,536 weights.
+  \item{} The projection layer contains 4,194,304 weights (one copy per patch).
+  \item{} The sequence length entering the encoder is 65.
+\end{options}
+\srcans{b, d}
+\qhead{16}{Source Q23; SA}
+\noindent Consider a single layer transformer with the following specifications:
+
+\noindent Vocabulary Size=6400\\
+Number of heads= 4\\
+Dimension for each head= 16\\
+Hidden layer size for the feed forward block = 200\\
+The feed forward block only contains one hidden layer.
+
+\noindent Calculate the total trainable weights between the input layer and hidden layer of the feed forward block. (Ignore bias)
+\srcans{12800}
+\newpage
+\examheading{2026 May10 ET}
+\qhead{17}{Source Q11; MCQ}
+\noindent You are given:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Image size: 64 $\times$ 64
+  \item Patch size: 16 $\times$ 16
+  \item Number of input channels: 3 (RGB)
+  \item Embedding dimension: 128
+\end{itemize}
+\noindent You want to implements patch embedding using a single nn.Conv2d layer in PyTorch such that:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Each patch becomes one token.
+  \item The convolution extracts non-overlapping patches.
+  \item The output shape becomes: (B, 128, 4, 4) where B is batch size.
+\end{itemize}
+\noindent You write:
+
+\centredimg{244.0pt}{w10_i008.png}
+\noindent Which of the following configurations correctly implement non-overlapping 16$\times$16 patches?
+
+\begin{options}
+  \item{} kernel\_size = 3, stride = 1, padding = 1
+  \item{} kernel\_size = 16, stride = 8, padding = 0
+  \item{} kernel\_size = 16, stride = 16, padding = 0
+  \item{} kernel\_size = 4, stride = 4, padding = 0
+\end{options}
+\srcans{c}
+\qhead{18}{Source Q13; MCQ}
+\noindent The following code computes a metric -
+
+\centredimg{267.0pt}{w10_i009.png}
+\noindent Which of the following situations does the above metric becomes useful in?
+
+\begin{options}
+  \item{} Generating next tokens in a text summarization task.
+  \item{} Identifying which token is most semantically similar to a given token.
+  \item{} Generating fixed positional embeddings for tokens.
+  \item{} Creating word embedding vectors to be fed into a transformer model.
+\end{options}
+\srcans{b}
+\qhead{19}{Source Q14; MCQ}
+\noindent You are preparing a dataset to train an encoder-decoder model with the first batch of training data as follows:
+
+\noindent Training data: [Good evening sir, Amazing data today and a great meeting too, The sky is blue]
+
+\noindent What will be the output dimension when you process the data with the following line of code? Assume word-level tokenization.
+
+\centredimg{354.0pt}{w10_i010.png}
+\begin{options}
+  \item{} 3x8
+  \item{} 8x3
+  \item{} 8x8
+  \item{} 8x1
+\end{options}
+\srcans{b}
+\qhead{20}{Source Q15; MCQ}
+\noindent In a Transformer layer, the residual connection is typically implemented as:
+
+\begin{options}
+  \item{} output = SubLayer(input)
+  \item{} output = input $\times$ SubLayer(input)
+  \item{} output = concat(input, SubLayer(input))
+  \item{} output = input + SubLayer(input)
+\end{options}
+\srcans{d}
+\qhead{21}{Source Q16; MCQ}
+\noindent Given a tensor with shape (batch\_size = 32, seq\_len = 50, d\_model = 768), how is Layer Normalization applied in a Transformer?
+
+\begin{options}
+  \item{} It is applied once per batch (32 times), normalizing across all tokens and features.
+  \item{} It is applied once per sequence position (50 times), normalizing across batch and features.
+  \item{} It is applied independently to each token (32 $\times$ 50 = 1600 times), normalizing across the 768 feature dimensions.
+  \item{} It is applied once per feature dimension (768 times), normalizing across batch and sequence length.
+\end{options}
+\srcans{c}
+\qhead{22}{Source Q17; MCQ}
+\noindent In Layer Normalization, which parameters are learned during training?
+
+\begin{options}
+  \item{} Mean and variance
+  \item{} Gain ($\gamma$) and bias ($\beta$)
+  \item{} Only the normalization threshold
+  \item{} No parameters are learned; it’s a fixed operation
+\end{options}
+\srcans{b}
+\qhead{23}{Source Q18; MCQ}
+\noindent The following tokenizer is applied on the input data given in the code:
+
+\centredimg{204.0pt}{w10_i011.png}
+\noindent Assume the tokenizer produces the following output (including special tokens):
+
+\noindent \inlineimg{396.8pt}{w10_i012.png}
+
+\noindent Which of the following would be the correct value of the attention mask for the \inlineimg{33.9pt}{w10_i013.png} tokens?
+
+\begin{options}
+  \item{} 0
+  \item{} -1
+  \item{} 1
+  \item{} It will randomly take a value from -1, 0, or 1.
+\end{options}
+\srcans{a}
+\qhead{24}{Source Q20; MCQ}
+\noindent A tokenizer is configured as follows:
+
+\centredimg{356.0pt}{w10_i014.png}
+\noindent You preprocess the following text:
+
+\noindent text = “Deep learning is amazing”
+
+\centredimg{363.0pt}{w10_i015.png}
+\noindent Which of the following is the most likely format of tokens[“input\_ids”]?
+
+\begin{options}
+  \item{} \inlineimg{302.1pt}{w10_i016.png}
+  \item{} \inlineimg{343.7pt}{w10_i017.png}
+  \item{} \inlineimg{343.7pt}{w10_i018.png}
+  \item{} \inlineimg{302.1pt}{w10_i019.png}
+\end{options}
+\srcans{b}
+\qhead{25}{Source Q25; SA}
+\noindent Consider a word embedding model with a vocabulary size of 3200 and a hidden dimension of 64. The model uses fixed sinusoidal positional encodings based on token positions. How many trainable parameters are present in the positional encoding layer? (Ignore bias terms.)
+
+\srcans{0}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\qhead{26}{Source Q4; MCQ}
+\noindent We are given the Q, K, V matrices to compute the scaled dot product attention matrix for a transformer.
+
+\noindent Keeping everything else same we double every value in the V matrix.
+
+\noindent How will this change the scaled dot product attention scores that are computed?
+
+\begin{options}
+  \item{} There won't be any change to the attention scores.
+  \item{} Attention scores will double.
+  \item{} Attention scores will get halved.
+  \item{} Attention scores will change but we can't determine how much they will change without checking the actual values of the V matrix.
+\end{options}
+\srcans{a}
+\qhead{27}{Source Q7; MCQ}
+\noindent Consider an attention mechanism defined as:
+
+\noindent Attention(Q, K, V) = softmax(QK\textsuperscript{T}) V
+
+\noindent Which of the following is the most likely consequence of removing the scaling factor in this attention computation?
+
+\begin{options}
+  \item{} The attention scores become smaller, leading to uniform attention weights.
+  \item{} The dot product values grow large, causing the softmax to produce extremely peaked distributions and unstable gradients.
+  \item{} The model becomes invariant to the dimensionality of key vectors.
+  \item{} The attention mechanism works as usual.
+\end{options}
+\srcans{b}
+\qhead{28}{Source Q9; MCQ}
+\noindent What is the primary capability that the Position-wise Feed-Forward Network (FFN) provides to the Transformer architecture?
+
+\begin{options}
+  \item{} The ability to attend to other tokens in the sequence and capture dependencies between words
+  \item{} The ability to preserve and utilize positional information about token order
+  \item{} The ability to apply non-linear transformations and learn complex feature interactions within each token's representation
+  \item{} The ability to mix information across different positions in the sequence
+\end{options}
+\srcans{c}
+\qhead{29}{Source Q10; MCQ}
+\noindent In decoder cross-attention, which statement correctly describes where the inputs to \inlineimg{20.5pt}{n_2026Jan_an_005-056.png} and \inlineimg{19.2pt}{n_2026Jan_an_005-058.png} come from?
+
+\begin{options}
+  \item{} Both \inlineimg{20.5pt}{n_2026Jan_an_005-061.png} and \inlineimg{19.2pt}{n_2026Jan_an_005-063.png} receive inputs from encoder
+  \item{} Both \inlineimg{20.5pt}{n_2026Jan_an_005-066.png} and \inlineimg{19.2pt}{n_2026Jan_an_005-068.png} receive inputs from decoder
+  \item{} \inlineimg{20.5pt}{n_2026Jan_an_005-072.png} receives encoder inputs; \inlineimg{19.2pt}{n_2026Jan_an_005-074.png} receives decoder inputs
+  \item{} \inlineimg{20.5pt}{n_2026Jan_an_005-077.png} receives decoder inputs; \inlineimg{19.2pt}{n_2026Jan_an_005-079.png} receives encoder inputs
+\end{options}
+\srcans{c}
+\qhead{30}{Source Q11; MCQ}
+\noindent A transformer model has the following embedding layer:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Vocabulary size = 50,000
+  \item Embedding dimension = 768
+\end{itemize}
+\noindent The embeddings are currently stored in \textbf{float32} format.
+
+\noindent You decide to optimize memory as follows:
+
+\noindent 1. Quantize \textbf{70\%} of the embedding vectors to \textbf{int8}\\
+2. Keep the remaining \textbf{30\%} in \textbf{float32} (for high-frequency tokens)
+
+\noindent What is the \textbf{overall percentage reduction in memory} for the embedding matrix?
+
+\noindent (Round to the nearest integer)
+
+\begin{options}
+  \item{} 52\%
+  \item{} 60\%
+  \item{} 53\%
+  \item{} 65\%
+\end{options}
+\srcans{c}
+\qhead{31}{Source Q12; MCQ}
+\noindent Consider the following code:
+
+\blockimg{445.0pt}{n_2026Jan_an_006-086.png}
+\noindent Which of the following describes the output of decoded\_texts?
+
+\begin{options}
+  \item{} The output will return decoded text strings with special tokens like [CLS] and [SEP] removed.
+  \item{} The output will include [CLS] and [SEP] tokens explicitly in each string.
+  \item{} The output will be a list of token IDs instead of strings and exclude special tokens.
+  \item{} The output will return the tokenized words but still include padding tokens.
+\end{options}
+\srcans{a}
+\qhead{32}{Source Q21; MSQ}
+\noindent You want to reduce parameters in multi-head attention from 4,096 to 1,024. Which of the following changes achieve(s) this? (MSQ)
+
+\begin{options}
+  \item{} Reduce heads from \inlineimg{33.9pt}{n_2026Jan_an_011-173.png} to \inlineimg{33.9pt}{n_2026Jan_an_011-175.png}
+  \item{} Reduce \inlineimg{44.8pt}{n_2026Jan_an_011-179.png} from 32 to 16
+  \item{} Reduce sequence length from 100 to 25
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\qhead{33}{Source Q4; MSQ}
+\noindent Which of the following are true about encoding categories?
+
+\begin{options}
+  \item{} One-hot encoding represents each class as a dense vector that captures semantic relationships.
+  \item{} Embedding layers always assign a fixed manually-defined vector to each class.
+  \item{} For any two distinct categories represented using one-hot encoding, the dot product between their vectors is always 0 .
+  \item{} For any two distinct categories represented using one-hot encoding, the Euclidean distance between their vectors is always 1 .
+  \item{} Embedding layers learn meaningful dense vectors where similar concepts have similar representations.
+\end{options}
+\srcans{c, e}
+\qhead{34}{Source Q16; MCQ}
+\blockimg{445.0pt}{w10_i000.png}
+\begin{options}
+  \item{} | Q | Decoder | | K | Encoder | | V | Encoder |
+  \item{} | Q | Encoder | | K | Decoder | | V | Decoder |
+  \item{} | Q | Decoder | | K | Decoder | | V | Encoder |
+  \item{} | Q | Encoder | | K | Encoder | | V | Decoder |
+\end{options}
+\srcans{a}
+\qhead{35}{Source Q17; MCQ}
+\noindent We train an encoder-decoder model.
+
+\noindent The encoder has the following projection matrices:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Q: 5$\times$4
+  \item K: 6$\times$4
+\end{itemize}
+\noindent The decoder has the following projection matrices:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Q: 6$\times$4
+  \item K: 3$\times$4
+\end{itemize}
+\noindent What will be the dimension of the attention matrix in the cross-attention layer?
+
+\begin{options}
+  \item{} 5$\times$3
+  \item{} 6$\times$6
+  \item{} 5$\times$6
+  \item{} 6$\times$3
+\end{options}
+\srcans{b}
+\qhead{36}{Source Q19; MCQ}
+\noindent For a vocabulary of size 200, if we want to represent each word as an embedding in \inlineimg{14.1pt}{w10_i001.png} then how many parameters does the embedding layer will need to learn?
+
+\begin{options}
+  \item{} 200
+  \item{} 5
+  \item{} 1000
+  \item{} 205
+\end{options}
+\srcans{c}
+\qhead{37}{Source Q20; MCQ}
+\blockimg{445.0pt}{w10_i002.png}
+\begin{options}
+  \item{} Because the formula only works for even values of i.
+  \item{} Because each i generates two dimensions (one sine and one cosine), so using (i = 0 to d-1) would produce 2d dimensions instead of d.
+  \item{} Because positional encoding requires i to be less than \inlineimg{17.9pt}{w10_i003.png}.
+  \item{} Because cosine terms replace the sine terms for half the dimensions.
+\end{options}
+\srcans{b}
+\qhead{38}{Source Q21; MCQ}
+\blockimg{445.0pt}{w10_i004.png}
+\begin{options}
+  \item{} self.layer\_norm(attention\_output)
+  \item{} self.layer\_norm(x + attention\_output)
+  \item{} x + self.layer\_norm(attention\_output)
+  \item{} self.layer\_norm(x) + attention\_output
+\end{options}
+\srcans{b}
+\qhead{39}{Source Q22; SA}
+\blockimg{445.0pt}{w10_i005.png}
+\srcans{0.4 to 0.6}
+\qhead{40}{Source Q28; MCQ}
+\blockimg{445.0pt}{w10_i006.png}
+\begin{options}
+  \item{} context\_length,vocab\_size,embedding\_dimension
+  \item{} vocab\_size,vocab\_size,embedding\_dimension
+  \item{} embedding\_dimension,context\_length,vocab\_size
+  \item{} vocab\_size,context\_length,embedding\_dimension
+\end{options}
+\srcans{d}
+\qhead{41}{Source Q31; MCQ}
+\blockimg{445.0pt}{w10_i007.png}
+\begin{options}
+  \item{} They must have the same weights (weight sharing)
+  \item{} They are independent learned transformations of the input
+  \item{} Key and Query must have the same weights, Value is independent
+  \item{} They implement dropout regularization
+\end{options}
+\srcans{b}

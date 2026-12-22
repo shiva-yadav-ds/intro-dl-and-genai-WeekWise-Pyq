@@ -1,0 +1,118 @@
+\examheading{2026 Aug16 Quiz-2}
+\qhead{1}{Source Q6; MCQ}
+\noindent Truncated BPTT with window \inlineimg{7.0pt}{w5_i000.png} is used on a long sequence. Which statement is correct?
+
+\begin{options}
+  \item{} The hidden state is reset every \inlineimg{7.0pt}{w5_i001.png} steps, so the model’s forward memory cannot exceed \inlineimg{7.0pt}{w5_i002.png} steps.
+  \item{} The forward pass propagates the hidden state through the entire sequence; only the backward pass is cut off after \inlineimg{7.0pt}{w5_i003.png} steps.
+  \item{} Truncation eliminates the vanishing-gradient problem entirely, because gradients no longer traverse long products.
+  \item{} Truncation increases memory usage because the whole computation graph must be retained.
+\end{options}
+\srcans{b}
+\qhead{2}{Source Q8; MCQ}
+\noindent Which of the following options is correct regarding the standard encoder-decoder architecture?
+
+\begin{options}
+  \item{} During training, we feed the decoder’s prediction from the previous step as input for the current step to stabilize learning.
+  \item{} We first train the encoder completely, and then using the context vector from the fully trained encoder, we train the decoder.
+  \item{} When working with batches of varying lengths, the loss function calculates gradients for padding tokens to ensure uniform batch updates.
+  \item{} None of these
+\end{options}
+\srcans{d}
+\qhead{3}{Source Q12; MSQ}
+\noindent Select the correct statements from the following:
+
+\begin{options}
+  \item{} If the sequence length doubles while all model hyperparameters remain unchanged, the number of trainable parameters in the RNN also doubles.
+  \item{} The hidden state at time step \inlineimg{4.5pt}{w5_i004.png} depends on both the current input \inlineimg{10.9pt}{w5_i005.png} and the hidden state from the previous time step \inlineimg{22.4pt}{w5_i006.png}.
+  \item{} The same input-to-hidden and hidden-to-hidden weight matrices are reused at every time step, regardless of the sequence length.
+  \item{} An RNN can process sequences of arbitrary length only if the input size changes with the sequence length.
+\end{options}
+\srcans{b, c}
+\qhead{4}{Source Q15; MSQ}
+\noindent A standard LSTM layer with a hidden dimension of \inlineimg{29.4pt}{n_2026May_q2_009-130.png} processes a sequence. At time step \inlineimg{4.5pt}{n_2026May_q2_009-131.png}, the network computes the forget gate \inlineimg{9.6pt}{n_2026May_q2_009-132.png}, the input gate \inlineimg{8.3pt}{n_2026May_q2_009-133.png}, and the candidate cell state \inlineimg{9.0pt}{n_2026May_q2_009-134.png}.
+
+\noindent Assuming standard activation functions (used in standard LSTM) and infinite-precision arithmetic, which of the following combinations of intermediate vectors are mathematically possible? Select all that apply.
+
+\begin{options}
+  \item{} \inlineimg{124.8pt}{w5_i012.png} \inlineimg{123.5pt}{w5_i013.png} \inlineimg{133.8pt}{w5_i014.png}
+  \item{} \inlineimg{124.8pt}{w5_i015.png} \inlineimg{123.5pt}{w5_i016.png} \inlineimg{133.8pt}{w5_i017.png}
+  \item{} \inlineimg{124.8pt}{w5_i018.png} \inlineimg{123.5pt}{w5_i019.png} \inlineimg{143.4pt}{w5_i020.png}
+  \item{} \inlineimg{124.8pt}{w5_i021.png} \inlineimg{133.1pt}{w5_i022.png} \inlineimg{133.8pt}{w5_i023.png}
+\end{options}
+\srcans{a, c}
+\qhead{5}{Source Q20; SA}
+\noindent A single LSTM layer has input (embedding) dimension \inlineimg{42.2pt}{w5_i024.png} and hidden dimension \inlineimg{46.7pt}{w5_i025.png}. Its three gates (forget, input, output) and its candidate cell state all operate on the concatenation \inlineimg{45.4pt}{w5_i026.png}. Counting all weights and biases (ignore the embedding table and any output layer), how many trainable parameters does the layer have?
+
+\srcans{117248}
+\newpage
+\examheading{2026 Apr12 Quiz-2}
+\qhead{6}{Source Q12; MCQ}
+\noindent You are designing a simple RNN to process sentences of length 10 words for next-word prediction in a chat application.
+
+\noindent Each word is represented using a vector of size 6.
+
+\noindent The RNN has:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Hidden layer size = 4 neurons
+  \item Output layer size = 5 neurons
+\end{itemize}
+\noindent What is the total number of trainable parameters in this RNN including biases?
+
+\begin{options}
+  \item{} 55
+  \item{} 64
+  \item{} 69
+  \item{} 90
+\end{options}
+\srcans{c}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\qhead{7}{Source Q18; MCQ}
+\noindent You are building a machine translation system (English to Hindi) using an RNN-based Encoder-Decoder architecture. Your junior developer makes the following claims about the architecture:
+
+\noindent Claim 1: “The encoder and decoder must have the same number of parameters (same hidden size, same number of layers).”\\
+Claim 2: “The encoder and decoder share the same weights during training to ensure consistency.”
+
+\noindent Which of the following statements is correct?
+
+\begin{options}
+  \item{} Both claims are TRUE - encoder and decoder must have identical architecture and share weights
+  \item{} Claim 1 is TRUE, Claim 2 is FALSE - they can have the same architecture but use separate, independent weights
+  \item{} Claim 1 is FALSE, Claim 2 is TRUE - they can have different architectures but must share weights
+  \item{} Both claims are FALSE - encoder and decoder can have different architectures (different hidden sizes, layers) and use separate, independent weights.
+\end{options}
+\srcans{d}
+\newpage
+\examheading{2025 Nov23 Quiz-2}
+\qhead{8}{Source Q149; MCQ}
+\blockimg{445.0pt}{n_2025Sep_q2_011-104.png}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{362.9pt}{n_2025Sep_q2_012-106.png}
+  \item{} \mbox{}\par\nobreak\optimg{420.0pt}{n_2025Sep_q2_012-108.png}
+  \item{} \mbox{}\par\nobreak\optimg{420.0pt}{n_2025Sep_q2_012-111.png}
+  \item{} \mbox{}\par\nobreak\optimg{420.0pt}{n_2025Sep_q2_012-113.png}
+\end{options}
+\srcans{c}
+\qhead{9}{Source Q152; MCQ}
+\noindent In an LSTM (Long Short-Term Memory) network, which pair of components correctly represents the short-term and long-term memory respectively?
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{178.6pt}{n_2025Sep_q2_013-122.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{173.4pt}{n_2025Sep_q2_013-125.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{169.6pt}{n_2025Sep_q2_013-127.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{179.2pt}{n_2025Sep_q2_013-129.png}
+\end{options}
+\srcans{b}
+\qhead{10}{Source Q153; MCQ}
+\blockimg{445.0pt}{n_2025Sep_q2_014-130.png}
+
+\begin{options}
+  \item{} Matrix multiplication ($\cdot$)
+  \item{} Element-wise multiplication ($\odot$)
+  \item{} Cross product (x)
+  \item{} Element-wise addition (+)
+\end{options}
+\srcans{b}

@@ -1,0 +1,119 @@
+\examheading{2026 Sept13 ET (FN)}
+\qhead{1}{Source Q2; MCQ}
+\noindent In a GAN trained using the original minimax (saturating) generator objective, suppose the discriminator becomes nearly perfect very early in training. What will be the most likely consequence of this?
+
+\begin{options}
+  \item{} The generator learns faster because the discriminator provides perfect classification.
+  \item{} Both the generator and discriminator converge immediately to the optimal solution.
+  \item{} The generator's loss becomes zero, indicating perfect image generation.
+  \item{} The generator experiences mode collapse.
+  \item{} The generator stops learning because it receives very small (vanishing) gradients.
+\end{options}
+\srcans{e}
+\qhead{2}{Source Q3; MCQ}
+\noindent A discriminative model and a generative model are trained on the same cat/dog dataset. Which statement is correct?
+
+\begin{options}
+  \item{} The discriminative model learns P(x); the generative model learns P(y|x).
+  \item{} The discriminative model learns P(y|x); the generative model learns P(x,y).
+  \item{} Both learn P(x, y) identically.
+  \item{} The generative model only learns a decision boundary.
+\end{options}
+\srcans{b}
+\qhead{3}{Source Q11; MCQ}
+\noindent The VAE loss has two terms: \hfil\penalty0\hfilneg \inlineimg{202.9pt}{n_2026May_fn_007-078.png}. What is the role of the \textbf{second} (KL) term? (Here, x is the input, x̂ is the reconstructed output, z is the latent variable, q(z|x) is the encoder's approximate posterior distribution over the latent space, and p(z) is the prior distribution over the latent space (typically a standard normal).)
+
+\begin{options}
+  \item{} Force pixel-perfect reconstruction
+  \item{} Regularize the latent space to stay close to the prior p(z)
+  \item{} Sharpen the generated image
+  \item{} Classify real vs. fake
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2026 Sept13 ET (AN)}
+\qhead{4}{Source Q4; MCQ}
+\noindent Which model is described as producing \textbf{blurry} images because its loss averages out fine details, but has \textbf{high diversity} and \textbf{stable training}?
+
+\begin{options}
+  \item{} GAN
+  \item{} VAE
+  \item{} DDIM
+  \item{} Classifier
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2026 Aug16 Quiz-2}
+\qhead{5}{Source Q4; MCQ}
+\noindent Let D(x) denote the discriminator’s output. Which of the following represents the most desirable discriminator output during stable GAN training?
+
+\begin{options}
+  \item{} D(real) = 0.9, D(fake) = 0.1
+  \item{} D(real) = 0.8, D(fake) = 0.2
+  \item{} D(real) = 1.0, D(fake) = 0.0
+  \item{} D(real) = 0.5, D(fake) = 0.5
+\end{options}
+\srcans{d}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\qhead{6}{Source Q13; SA}
+\noindent A GAN Generator has the following fully connected architecture:
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Input: latent noise vector of dimension \textbf{100}
+  \item Hidden Layer 1: \textbf{50} units
+  \item Hidden Layer 2: \textbf{50} units
+  \item Output Layer: generates a \textbf{4 $\times$ 4 image} (i.e., output dimension \textbf{16})
+  \item \textbf{Ignore all biases} (count weights only)
+\end{itemize}
+\noindent How many total parameters does the Generator have?
+
+\srcans{8300}
+\qhead{7}{Source Q24; MCQ}
+\noindent Consider the following true and model distributions:
+
+\noindent True distribution (P):
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Cat = 0.6
+  \item Dog = 0.3
+  \item Horse = 0.1
+\end{itemize}
+\noindent Model distribution (Q):
+
+\begin{itemize}[leftmargin=*,itemsep=2pt,topsep=2pt]
+  \item Cat = 0.5
+  \item Dog = 0.4
+  \item Horse = 0.1
+\end{itemize}
+\noindent Which of the following statements about KL divergence is TRUE?
+
+\begin{options}
+  \item{} \inlineimg{321.3pt}{w7_i000.png}
+  \item{} KL divergence can be negative if Q assigns higher probability than P.
+  \item{} KL divergence is always non-negative, and equals 0 only if P and Q are identical.
+  \item{} KL divergence does not depend on the probability values of Q.
+\end{options}
+\srcans{c}
+\newpage
+\examheading{2025 Nov23 Quiz-2}
+\qhead{8}{Source Q139; MCQ}
+\noindent What happens if the latent space in a GAN has too few dimensions for the task complexity?
+
+\begin{options}
+  \item{} Training becomes faster and results improve.
+  \item{} The discriminator becomes too powerful.
+  \item{} The generator memorizes all training images.
+  \item{} Generated images lack diversity and may look similar
+\end{options}
+\srcans{d}
+\qhead{9}{Source Q140; MCQ}
+\noindent At Nash Equilibrium in a perfectly trained GAN, what is the expected output of the discriminator D(G(z)) for a generated sample?
+
+\begin{options}
+  \item{} 0
+  \item{} 0.25
+  \item{} 0.5
+  \item{} 1
+\end{options}
+\srcans{c}

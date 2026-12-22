@@ -1,0 +1,268 @@
+\examheading{2026 Nov15 Quiz-1}
+\qhead{1}{Source Q2; MCQ}
+\noindent What will be the cross-entropy loss of a model that predicts a uniform distribution over 10 classes? (Assume one-hot target and the natural log.)
+
+\begin{options}
+  \item{} 0
+  \item{} 1.0
+  \item{} -1.0
+  \item{} ln(10) $\approx$ 2.303
+  \item{} -ln(10) $\approx$ -2.303
+  \item{} 10
+  \item{} -10
+\end{options}
+\srcans{d}
+\qhead{2}{Source Q14; SA}
+\blockimg{445.0pt}{n_2026Sep_q1_010-094.png}
+\srcans{0.000976 to 0.000977}
+\newpage
+\examheading{2026 Sept13 ET (FN)}
+\qhead{3}{Source Q17; MSQ}
+\noindent Which of the following options is/are correct regarding activation functions?
+
+\begin{options}
+  \item{} Using sigmoid function introduces non-linearity and also avoids vanishing gradients problem.
+  \item{} Using ReLU function does not introduce non-linearity because \inlineimg{111.4pt}{n_2026May_fn_013-134.png}
+  \item{} \inlineimg{46.1pt}{n_2026May_fn_013-137.png} function is not zero centered whereas \inlineimg{28.2pt}{n_2026May_fn_013-138.png} is zero centered.
+  \item{} The derivatives of \inlineimg{46.1pt}{n_2026May_fn_013-141.png} and \inlineimg{28.2pt}{n_2026May_fn_013-142.png} with respect to their inputs are never negative.
+\end{options}
+\srcans{c, d}
+\newpage
+\examheading{2026 Sept13 ET (AN)}
+\qhead{4}{Source Q24; SA}
+\noindent Consider two activation functions \inlineimg{64.0pt}{n_2026May_an_015-150.png} and \inlineimg{46.1pt}{n_2026May_an_015-151.png}. Let \inlineimg{105.6pt}{n_2026May_an_015-152.png}, what will be the value of \inlineimg{46.1pt}{n_2026May_an_015-153.png}? (Round to 3 decimals)
+\srcans{-0.601 to -0.599}
+\newpage
+\examheading{2026 Aug16 Quiz-2}
+\qhead{5}{Source Q16; MSQ}
+\noindent Consider an input \inlineimg{64.0pt}{w1_i068.png} and weights \inlineimg{69.8pt}{w1_i069.png} passing through a single neuron with an activation function. (Assume no bias) Which of the following cases would produce the output as zero?
+
+\begin{options}
+  \item{} The dot product of \inlineimg{11.5pt}{w1_i070.png} and \inlineimg{13.4pt}{w1_i071.png} is zero and the activation function is sigmoid
+  \item{} \inlineimg{13.4pt}{w1_i072.png} is a zero vector and the activation function is Relu
+  \item{} \inlineimg{11.5pt}{w1_i073.png} is a zero vector and the activation function is Relu
+  \item{} \inlineimg{13.4pt}{w1_i074.png} is a zero vector, \inlineimg{11.5pt}{w1_i075.png} is a vector sampled from a Gaussian Distribution and the activation function is tanh.
+\end{options}
+\srcans{b, c, d}
+\newpage
+\examheading{2026 July19 Quiz-1}
+\qhead{6}{Source Q2; SA}
+\noindent Consider the following data point and weight vector in a simple single layer neural network. (Assume that there is no bias.)
+
+\noindent \emph{x} = [1,0]\\
+\emph{w} = [0,1]
+
+\noindent Once the data flows through the simple network and is passed through the activation function, the final output comes out to be 0.5.
+
+\noindent Once you have identified the activation function, enter the maximum value that the derivative of the activation function can take.
+
+\srcans{0.2 to 0.3}
+\qhead{7}{Source Q4; MCQ}
+\noindent Consider a McCulloch-Pitts (MP) neuron with binary inputs, unit positive weights, and no inhibitory connections.
+
+\noindent Given the following data points:
+
+\noindent \emph{a} = [0,0]\\
+\emph{b} = [1,1]\\
+\emph{c} = [1,0]
+
+\noindent The neuron must satisfy:
+
+\noindent a $\rightarrow$ 0\\
+b $\rightarrow$ 0\\
+c $\rightarrow$ 1
+
+\noindent Which of the following statements is TRUE (\emph{$\theta$} is the threshold for the neuron to fire.)?
+
+\begin{options}
+  \item{} This is possible with \inlineimg{6.4pt}{w1_i028.png} = 1
+  \item{} This is possible with \inlineimg{6.4pt}{w1_i029.png} = 2
+  \item{} This is possible with some threshold value
+  \item{} This is impossible for a standard MP neuron
+\end{options}
+\srcans{d}
+\qhead{8}{Source Q6; MCQ}
+\noindent A student is training a neural network for regression problem with a sigmoid activation at the output layer \inlineimg{8.3pt}{w1_i030.png} to predict the continuous value between 0 and 1. The true mathematical error term for Mean Squared Error (MSE) loss is \inlineimg{27.5pt}{w1_i031.png}. However, due to a coding mistake, the student implements the error term for Binary Cross-Entropy (BCE) loss instead, calculating it as \inlineimg{70.4pt}{w1_i032.png}. Assuming the network has not yet reached zero error (\inlineimg{29.4pt}{w1_i033.png}), which of the following correctly describes the relationship between the implemented \inlineimg{26.2pt}{w1_i034.png} and the true \inlineimg{27.5pt}{w1_i035.png}?
+
+\begin{options}
+  \item{} The student’s \inlineimg{5.8pt}{w1_i036.png} equals the true \inlineimg{5.8pt}{w1_i037.png} because the error term \inlineimg{17.9pt}{w1_i038.png} always holds regardless of loss function.
+  \item{} The student’s \inlineimg{5.8pt}{w1_i039.png} is always at least 4 times larger in magnitude than true \inlineimg{5.8pt}{w1_i040.png}.
+  \item{} The student’s \inlineimg{5.8pt}{w1_i041.png} is smaller than the true \inlineimg{5.8pt}{w1_i042.png} because sigmoid squashes the gradient.
+  \item{} The student’s \inlineimg{5.8pt}{w1_i043.png} equals the true \inlineimg{5.8pt}{w1_i044.png} only when \inlineimg{39.0pt}{w1_i045.png}, since \inlineimg{65.3pt}{w1_i046.png} is maximum there and cancels with the MSE factor.
+\end{options}
+\srcans{b}
+\qhead{9}{Source Q12; MCQ}
+\noindent A perceptron in 2D is defined by a linear decision function:
+
+\centredimg{300.0pt}{n_2026May_q1_008-075.png}
+\noindent Suppose a classification rule satisfies:
+
+\noindent 1. All points with x1 + x2 = 1 are classified as +1\\
+2. All points with x1 + x2 = 0 are classified as -1\\
+3. All points with x1 + x2 = 2 are classified as -1
+
+\noindent Which of the following is TRUE?
+
+\begin{options}
+  \item{} The problem is linearly separable because classes depend only on x1 + x2
+  \item{} The problem is not linearly separable
+  \item{} A linear separator exists only if w1 = w2
+  \item{} The problem is linearly separable when w1 = -w2
+\end{options}
+\srcans{b}
+\qhead{10}{Source Q14; MCQ}
+\noindent A student is using a single neuron with activation \inlineimg{60.2pt}{n_2026May_q1_009-091.png} where \hfil\penalty0\hfilneg \inlineimg{134.4pt}{n_2026May_q1_009-092.png}
+
+\noindent Can this single neuron represent XOR exactly for the four binary input pairs?
+
+\begin{options}
+  \item{} A suitable choice of parameters can represent XOR exactly.
+  \item{} XOR always requires at least one hidden layer, hence it can not represent XOR exactly for the four binary input pairs.
+  \item{} It can not represent XOR exactly for the four binary input pairs but only when \inlineimg{44.8pt}{w1_i050.png}.
+  \item{} It can not represent XOR exactly for the four binary input pairs because a single neuron can only represent linear decision boundaries.
+\end{options}
+\srcans{a}
+\noindent \textbf{Shared context (source entry E17)}\par\nobreak
+\noindent Consider the following neural network and answer the given subquestions.
+
+\blockimg{445.0pt}{w1_i051.png}
+\noindent A feedforward neural network has 2 input neurons, one hidden layer (l = 1) with 2 neurons, and one output neuron (l = 2). Every neuron uses the sigmoid activation \inlineimg{120.3pt}{w1_i052.png}. For each layer \inlineimg{4.5pt}{w1_i053.png} : \inlineimg{108.2pt}{w1_i054.png} \inlineimg{61.4pt}{w1_i055.png}, \inlineimg{40.3pt}{w1_i056.png} Here \inlineimg{7.0pt}{w1_i057.png} is the input. Binary cross entropy loss is being used.
+
+\noindent \inlineimg{237.4pt}{w1_i058.png}
+
+\centredimg{284.0pt}{w1_i059.png}
+\noindent \inlineimg{218.2pt}{w1_i060.png}
+
+\qhead{11}{Source Q18; SA}
+\noindent Compute the pre-activation input to the output neuron, \inlineimg{16.6pt}{w1_i061.png}, and the final output \inlineimg{55.7pt}{w1_i062.png}. Give \inlineimg{6.4pt}{w1_i063.png} correct to four decimal places.
+
+\srcans{0.57 to 0.61}
+\qhead{12}{Source Q19; SA}
+\noindent Compute \inlineimg{33.9pt}{w1_i064.png} i.e., the gradient of the loss with respect to the hidden-layer weight \inlineimg{23.7pt}{w1_i065.png} (connecting input \inlineimg{12.2pt}{w1_i066.png} to hidden neuron \inlineimg{16.6pt}{w1_i067.png}). Give the value correct upto four decimal places.
+
+\srcans{0.01 to 0.03}
+\qhead{13}{Source Q20; MCQ}
+\noindent Which statement is guaranteed by the Universal Approximation Theorem (UAT)?
+
+\begin{options}
+  \item{} A sufficiently large neural network can always be trained successfully using gradient descent.
+  \item{} The theorem provides a bound on the number of neurons required for a given approximation error.
+  \item{} The theorem provides a bound on the amount of training data required.
+  \item{} None of these
+\end{options}
+\srcans{d}
+\newpage
+\examheading{2026 May10 ET}
+\qhead{14}{Source Q21; MSQ}
+\noindent Which of the following statements about the Universal Approximation Theorem (UAT) is/are correct?
+
+\begin{options}
+  \item{} A neural network must have at least two hidden layers to approximate any continuous function.
+  \item{} A single hidden layer neural network with a non-linear activation function can approximate any continuous function on a compact domain, given sufficient neurons.
+  \item{} The Universal Approximation Theorem guarantees that the network can learn the function efficiently during training.
+  \item{} The Universal Approximation Theorem holds only for ReLU activation functions.
+  \item{} The Universal Approximation Theorem does not apply if the activation function is linear.
+\end{options}
+\srcans{b, e}
+\newpage
+\examheading{2026 May10 ET (AN)}
+\qhead{15}{Source Q24; SA}
+\blockimg{445.0pt}{n_2026Jan_an_014-209.png}
+\srcans{0.4 to 0.6}
+\newpage
+\examheading{2026 Apr12 Quiz-2}
+\noindent \textbf{Shared context (source entry E22)}\par\nobreak
+\noindent Consider a single artificial neuron with a sigmoid activation function. The neuron has two inputs (\inlineimg{12.2pt}{w1_i016.png} = 1) and (\inlineimg{12.2pt}{w1_i017.png} = 2). The initial weights are (\inlineimg{14.1pt}{w1_i018.png} = 0.5) and (\inlineimg{14.1pt}{w1_i019.png} = -0.5). No bias term is used. The desired output is (y = 1). The learning rate for stochastic gradient descent (SGD) is (\inlineimg{6.4pt}{w1_i020.png} = 0.1). The neuron employs the sigmoid activation function
+
+\centredimg{116.0pt}{w1_i021.png}
+\noindent and the binary cross-entropy loss function. Based on the above data, answer the given subquestions.
+
+\qhead{16}{Source Q21; MCQ}
+\noindent What are the gradients of the loss with respect to the weights \inlineimg{14.1pt}{w1_i022.png} and \inlineimg{14.1pt}{w1_i023.png} at the first iteration?
+
+\begin{options}
+  \item{} \inlineimg{160.0pt}{w1_i024.png}
+  \item{} \inlineimg{160.0pt}{w1_i025.png}
+  \item{} \inlineimg{160.0pt}{w1_i026.png}
+  \item{} \inlineimg{160.0pt}{w1_i027.png}
+\end{options}
+\srcans{d}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\qhead{17}{Source Q2; MCQ}
+\noindent You are training an artificial neural network (ANN) for a regression task to predict house prices. After inspecting the target variable (price) in your dataset, you observe that while most prices fall within a predictable range, there are a handful of extremely expensive mansions and a few properties sold under unusual circumstances that represent severe outliers. Your primary goal is to build a model that performs well on typical houses without letting its predictions be overly influenced by these rare, extreme values. You also desire smoother convergence during training. Which loss function should you primarily consider for this task?
+
+\begin{options}
+  \item{} Mean Squared Error
+  \item{} Sum of Squared Errors
+  \item{} Huber Loss
+  \item{} Binary Cross-Entropy Loss
+\end{options}
+\srcans{c}
+\noindent \textbf{Shared context (source entry E4)}\par\nobreak
+\noindent Based on the above data, answer the given subquestions.
+
+\blockimg{445.0pt}{w1_i008.png}
+\qhead{18}{Source Q5; SA}
+\noindent \inlineimg{192.6pt}{w1_i009.png}
+
+\srcans{5.9 to 6.1}
+\qhead{19}{Source Q6; SA}
+\noindent \inlineimg{254.7pt}{w1_i010.png}
+
+\srcans{1.9 to 2.1}
+\qhead{20}{Source Q7; MCQ}
+\centredimg{260.0pt}{w1_i011.png}
+\begin{options}
+  \item{} \inlineimg{109.4pt}{w1_i012.png}
+  \item{} \inlineimg{112.6pt}{w1_i013.png}
+  \item{} \inlineimg{76.2pt}{w1_i014.png}
+  \item{} \inlineimg{119.0pt}{w1_i015.png}
+\end{options}
+\srcans{b}
+\newpage
+\examheading{2025 Nov23 Quiz-2}
+\qhead{21}{Source Q133; MCQ}
+\noindent The Huber Loss function is introduced as a robust alternative to Mean Squared Error (MSE) and Mean Absolute Error (MAE). What is the primary characteristic of Huber Loss that makes it robust to outliers?
+
+\begin{options}
+  \item{} It always produces a gradient of zero for all errors, preventing large updates.
+  \item{} It exclusively uses a quadratic penalty, but only for errors exactly at the threshold.
+  \item{} It transitions from a quadratic loss for small errors to a linear loss for large errors, thereby down-weighting the impact of outliers.
+  \item{} It entirely ignores errors beyond a certain delta, considering them irrelevant.
+  \item{} It applies a logarithmic transformation to all error values before computing the loss.
+\end{options}
+\srcans{c}
+\newpage
+\examheading{2025 Oct26 Quiz-1}
+\noindent Note: In all the questions, assume necessary imports wherever applicable.
+
+\noindent \textbf{Shared context (source entry E11)}\par\nobreak
+\noindent Based on the above data, answer the given subquestions.
+
+\blockimg{445.0pt}{w1_i000.png}
+\qhead{22}{Source Q88; MCQ}
+\noindent If all the weights are initalized to 0 and the input to the network is also a zero vector, then what should be the value of bias so that the output of the network is 0.5 ?
+
+\begin{options}
+  \item{} 0.5
+  \item{} ln(5)
+  \item{} ln(1)
+  \item{} 1
+\end{options}
+\srcans{c}
+\noindent \textbf{Shared context (source entry E14)}\par\nobreak
+\blockimg{445.0pt}{w1_i001.png}
+\qhead{23}{Source Q90; MCQ}
+\noindent Select the equation representing the forward pass of the given network:
+
+\begin{options}
+  \item{} \inlineimg{274.6pt}{w1_i002.png}
+  \item{} \inlineimg{277.1pt}{w1_i003.png}
+  \item{} \inlineimg{240.6pt}{w1_i004.png}
+  \item{} \inlineimg{236.2pt}{w1_i005.png}
+\end{options}
+\srcans{b}
+\qhead{24}{Source Q91; SA}
+\centredimg{283.0pt}{w1_i006.png}
+\srcans{1}
