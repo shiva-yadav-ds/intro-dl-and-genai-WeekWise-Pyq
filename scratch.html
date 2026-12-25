@@ -187,6 +187,7 @@
 
     const CHUNK = 65536;            // PDF.js asks for the file in pieces of this size
     const TAIL = 65536;             // the end of the file holds its table of contents: it is fetched right away
+    const SMALL_WEEKS = [7, 8, 11];   // PDFs that fit into one piece: GitHub answers "416" when asked for their end
     const LIBRARY = { "pdf.min.mjs": [398237, 97e3], "pdf.worker.min.mjs": [1417586, 339e3] };   // unpacked size, size on the way
     const wire = [];                // running and finished downloads: { got, size }
     const track = size => { const part = { got: 0, size }; wire.push(part); pages.forEach(p => p.wait?.parts.push(part)); return part; };
@@ -1214,9 +1215,12 @@
           url = `${entry.pdf}?v=${entry.pdfVersion}`;
         }
         // the topic-wise PDF is this PDF followed by a tail of its own, with the same questions in topic order
-        const [start, tail] = [track(CHUNK), track(entry ? entry.size - entry.pdfSize : TAIL)];
-        const ends = [load(url, { range: `0-${CHUNK - 1}`, part: start, tries: 5 }), entry
+        const small = !entry && SMALL_WEEKS.includes(Number(asked));
+        const [start, tail] = [track(CHUNK), track(entry ? entry.size - entry.pdfSize : small ? 0 : TAIL)];
+        const head = load(url, { range: `0-${CHUNK - 1}`, part: start, tries: 5 });
+        const ends = [head, entry
           ? load(`${entry.tail}?v=${entry.version}`, { part: tail, tries: 5 }).then(({ data }) => ({ data, from: entry.pdfSize }))
+          : small ? head.then(({ total }) => ({ data: new Uint8Array(0), from: total }))
           : load(url, { range: `-${TAIL}`, part: tail, tries: 5 })];
         ends[0].catch(() => {});
         ends[1].catch(() => {});

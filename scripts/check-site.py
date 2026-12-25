@@ -37,4 +37,7 @@ for w in config['weeks']:
     p=ROOT/f'output/pdf/Introduction_to_Generative_AI_week_{w["id"]}_QP.pdf'
     assert p.read_bytes().startswith(b'%PDF-'),p
     assert (ROOT/f'week-{w["id"]}.html').read_text().count('?v='+version)==3,w['id']
+# the reader does not ask for the end of a PDF that fits into its first piece
+small=[int(n) for n in re.search(r'const SMALL_WEEKS = \[([\d, ]*)\]',(ROOT/'scratch.html').read_text())[1].split(',')]
+assert small==[w['id'] for w in config['weeks'] if (ROOT/f'output/pdf/Introduction_to_Generative_AI_week_{w["id"]}_QP.pdf').stat().st_size<=65536],'SMALL_WEEKS in scratch.html'
 print('PASS: 13 pages, all local links/anchors, 12 PDFs, 262-question counts.')
