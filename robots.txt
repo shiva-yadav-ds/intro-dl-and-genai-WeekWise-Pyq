@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shiva-yadav-ds.github.io/intro-dl-and-genai-WeekWise-Pyq/sitemap.xml
+Sitemap: https://iitm-scholar-hub.pages.dev/notes/weekwise-GenAI/sitemap.xml
